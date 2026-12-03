@@ -48,6 +48,7 @@ export default function SummernoteEditor({
       lang: 'id-ID',
       placeholder,
       tabsize: 2,
+      tabDisable: true,
       height,
       dialogsInBody: true,
       followingToolbar: false,
@@ -88,9 +89,10 @@ export default function SummernoteEditor({
         onInit() {
           try {
             $el.summernote('code', value || '');
-          } catch {
-            /* abaikan */
+          } catch (err) {
+            console.error('Summernote init error:', err.message);
           }
+
           if (disabled) {
             try {
               $el.summernote('disable');
@@ -101,6 +103,15 @@ export default function SummernoteEditor({
         },
         onChange(contents) {
           onChangeRef.current?.(contents ?? '');
+        },
+        onBeforeCommand(contents) {
+          // Cegah IndexSizeError pada list operations
+          try {
+            const range = window.getSelection().getRangeAt(0);
+            if (!range) return;
+          } catch {
+            return false;
+          }
         },
         onImageUpload(files) {
           const list = Array.from(files || []).filter((f) => f?.type?.startsWith('image/'));

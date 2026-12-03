@@ -1,0 +1,955 @@
+root@DietPi:~# echo "=== PM2 ERROR LOG ==="
+tail -n 50 /home/yudhas/.pm2/logs/dailylog-error.log 2>/dev/null
+
+echo "=== PM2 OUT LOG ==="
+tail -n 30 /home/yudhas/.pm2/logs/dailylog-out.log 2>/dev/null
+
+echo "=== LOG DI HOME YUDHAS ==="
+find /home/yudhas -maxdepth 4 -iname "*log*" -type f 2>/dev/null | xargs -r tail -n 30
+=== PM2 ERROR LOG ===
+2026-12-01T14:09:55: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:09:59: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:10:02: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:10:05: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:10:10: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:14: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:17: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:20: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:24: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:27: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:30: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:33: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:36: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:40: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:43: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:46: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:49: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:10:53: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:45: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:48: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:50: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:56: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:58: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:01: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:04: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:07: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:10: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:13: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:17: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:20: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:23: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:26: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:12:29: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:12:32: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:12:35: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:04: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:07: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:09: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:12: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:15: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:18: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:21: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:24: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:27: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:31: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:34: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:37: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:40: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:43: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:46: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+=== PM2 OUT LOG ===
+2026-12-01T14:14:19: Pengingat email aktif (jadwal: 0 7 * * *). Atur SMTP_HOST di .env untuk mengaktifkan kirim.
+2026-12-01T14:14:19: DailyLog berjalan di http://localhost:21000
+2026-12-01T14:14:42: Pengingat email aktif (jadwal: 0 7 * * *). Atur SMTP_HOST di .env untuk mengaktifkan kirim.
+2026-12-01T14:14:42: DailyLog berjalan di http://localhost:21000
+=== LOG DI HOME YUDHAS ===
+==> /home/yudhas/.pm2/pids/dailylog-0.pid <==
+62336
+==> /home/yudhas/.pm2/logs/dailylog-out.log <==
+2026-12-01T14:14:19: Pengingat email aktif (jadwal: 0 7 * * *). Atur SMTP_HOST di .env untuk mengaktifkan kirim.
+2026-12-01T14:14:19: DailyLog berjalan di http://localhost:21000
+2026-12-01T14:14:42: Pengingat email aktif (jadwal: 0 7 * * *). Atur SMTP_HOST di .env untuk mengaktifkan kirim.
+2026-12-01T14:14:42: DailyLog berjalan di http://localhost:21000
+
+==> /home/yudhas/.pm2/logs/dailylog-error.log <==
+2026-12-01T14:11:50: Gagal koneksi database: Access denied for user 'yudhas_yudhas_iskariot'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:56: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:11:58: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:01: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:04: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:07: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:10: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:13: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:17: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:20: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:23: Gagal koneksi database: Access denied for user 'yudhas_app'@'127.0.0.1' (using password: YES)
+2026-12-01T14:12:26: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:12:29: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:12:32: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:12:35: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:04: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:07: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:09: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:12: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:15: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:18: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:21: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:24: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:27: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:31: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:34: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:37: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:40: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:43: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:46: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+
+==> /home/yudhas/public_html/upload/login.html <==
+
+        document.getElementById('register-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            clearMsg();
+            const btn = document.getElementById('register-btn');
+            btn.disabled = true; btn.textContent = 'Memproses...';
+            try {
+                const username = document.getElementById('register-username').value.trim();
+                const password = document.getElementById('register-password').value;
+                const password2 = document.getElementById('register-password2').value;
+                if (password !== password2) throw new Error('Konfirmasi password tidak sama.');
+
+                await Auth.register(username, password);
+                showMsg('Akun berhasil dibuat. Silakan login.', 'success');
+                await refreshRegisterState();
+                showTab('login');
+                document.getElementById('login-username').value = username;
+                document.getElementById('login-password').focus();
+            } catch (err) {
+                showMsg(err.message || 'Registrasi gagal.', 'error');
+                await refreshRegisterState();
+            } finally {
+                btn.disabled = false; btn.textContent = 'Buat Akun';
+            }
+        });
+
+        init();
+    </script>
+</body>
+</html>
+==> /home/yudhas/public_html/absen/login.html <==
+          showError("Tidak dapat terhubung ke server. Periksa URL API.");
+          SIRA.setPageError("Tidak dapat menghubungi server login.");
+        }).finally(function () {
+          SIRA.setPageLoading(false);
+        });
+      }
+
+      SIRA.$("lg-btn").onclick = doLogin;
+      SIRA.$("lg-user").addEventListener("keydown", function (e) {
+        if (e.key === "Enter") SIRA.$("lg-pass").focus();
+      });
+      SIRA.$("lg-pass").addEventListener("keydown", function (e) {
+        if (e.key === "Enter") doLogin();
+      });
+
+      if (SIRA.STATE.sesi) {
+        SIRA.setPageLoading(true, "Memeriksa sesi...");
+        SIRA.api("dashboard", { tanggal: SIRA.isoLokalHariIni() }).then(function (res) {
+          if (res.result === "success") window.location.href = "./dashboard.html";
+        }).catch(function () {
+          SIRA.setPageError("Tidak dapat memeriksa sesi yang tersimpan.");
+        }).finally(function () {
+          SIRA.setPageLoading(false);
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
+
+==> /home/yudhas/public_html/assets/images/blog-3.jpg <==
+▒\▒▒o+▒▒uRM▒▒   ▒T▒▒
+Ϣ3<▒▒雀PvB▒▒D▒.r?▒D▒▒▒▒/̉SꌚP▒n
+L▒?¨▒▒.▒▒▒P▒7▒
+▒F▒▒▒▒g▒<▒▒▒▒W▒;:▒▒:▒n▒b▒&|x▒▒DAt▒▒5P"Fhq8M▒U▒▒▒▒▒▒▒>▒DGe▒▒▒i▒▒/▒)▒▒▒▒T▒▒5▒s▒RBA▒ti▒▒M▒uD▒U)ށ:@▒SD▒N@!'3▒9▒▒▒P.s▒!▒)▒▒X▒▒΋,=7D▒▒N$▒H▒▒4▒▒▒@h▒
+
+▒ߪ▒▒▒I▒▒"▒6▒▒▒f▒ĉ▒▒▒-P ▒9ؐ▒▒▒z▒a▒▒▒▒▒&s
+▒l6XfQ"▒Bme▒▒ Н ے▒'aY▒▒▒S▒▒nB▒▒P▒x▒▒▒▒▒D#n▒@▒ӵ(쵽▒;0▒HT▒▒▒'▒X▒▒I▒'-▒▒▒▒p▒m%▒▒C▒▒;▒▒▒▒▒A▒q$▒▒ʕa▒▒ް
+▒▒▒▒\0▒Ph▒lK▒▒▒"g▒v▒ߘ▒$'▒n▒▒▒y▒љ(pC▒V▒▒▒▒▒▒:#&
+▒▒U▒▒▒0▒▒▒▒▒.,▒V▒▒▒'x▒y[▒7▒▒▒▒3s▒▒▒#▒   ▒▒▒   ▒(m▒
+                                           l5▒
+▒\rU▒▒Ѩϒu?Q▒▒L▒▒▒<▒▒[▒▒\▒▒▒▒▒n▒"$9▒▒j▒Fߒt▒.u▒Nd,▒z▒▒eJ#sE▒▒:-▒3Ef▒▒d▒▒Rts▒n▒▒`▒ԡAM▒▒2!▒Ҏ▒&▒▒Ae<▒BOp▒▒▒▒w/▒▒Ytg▒▒▒▒EX
+▒
+<̓▒▒▒▒dK▒tG▒L▒▒7'▒`t▒-▒jYE
+O▒G▒U▒ˢ2▒▒▒hm▒P,g:i▒3t>E▒▒B▒hD▒▒▒{&56\o▒$e▒3@I:E<]ʫ▒u▒▒:▒▒
+                                                          ▒dTwHdL�5N▒g▒▒▒▒į)▒,
+▒(▒
+▒▒ˢ▒h▒#▒[▒J3▒2▒▒hp衄>▒AS▒yZ&▒▒7>▒▒▒
+▒M0▒jSߩ▒▒▒8a▒Ӹ▒@▒L▒6Gm▒!▒q8<▒v▒"▒ax▒▒<;▒▒$|▒▒$Jz#3▒b▒▒▒A▒▒
+▒:▒t!z#&
+▒m$)"▒)▒▒▒▒<wNӇt▒▒<m▒<▒/▒;ꈉR▒D▒QEQS▒샻 ▒▒;▒;Ц▒pG▒3jv▒▒▒▒ª      h衞▒0▒**P▒P▒:uP▒wP▒u
+wGf_▒Mk▒▒3aҕ+T@{▒f▒$▒�;vQ▒evQ▒e▒=▒▒▒^ ▒▒▒▒^ ▒▒▒▒^1▒\▒▒d▒▒]G$▒AFw▒Q]▒Dw`▒▒▒▒N(▒
+▒▒OOONNON▒#
+▒n▒4'▒}%
+▒Lfq1+▒~▒▒h▒njD;"▒▒▒
+M▒utL▒l9▒mƈd▒▒▒▒▒▒▒▒▒.l3l▒踼DIFS_▒▒7s&▒▒`7▒▒▒@▒s▒▒SÝs=F▒K▒▒▒(S▒i▒▒2Gk▒bBH▒
+h▒▒Wܪb2Ci4▒▒▒▒▒8'/▒4▒9▒OA▒D▒▒▒r▒|▒&&ȣ▒▒▒a▒▒▒~,SZ▒Q𩝣m▒▒▒▒Gh&▒   o▒f▒H▒▒▒▒dI&▒K▒8vU
+                                ▒▒▒#M�rii▒Lh▒Lr*▒2▒t▒恪n▒W#▒▒h▒▒▒Uș▒▒▒ʩ▒▒Q-fCU&C▒~ap▒o▒
+▒▒
+▒▒J▒u2▒Ð▒!▒▒n ▒7▒▒ܙ▒k▒<▒f]▒▒&▒twXf▒▒?}▒▒4"v▒▒ H▒Cm▒$B▒L▒%▒gw▒w▒eN▒q▒▒;▒▒,▒<▒&▒P▒▒▒T7<▒▒{▒h▒%IT  ▒#-z/(▒▒▒BNp▒ܲ▒W▒2*▒▒▒▒LGi▒▒tѢh▒0▒X▒▒▒▒4B▒▒▒o▒}▒▒▒▒}▒▒knQ▒1~xu=շr▒▒▒ʫW▒TkD▒v▒Z)▒0X`8Y▒uq▒▒▒(^▒▒kQ▒▒▒▒߱Y▒y▒Gei     ▒E;▒[▒▒▒▒▒t▒▒y▒▒Q▒▒▒f~▒7▒▒▒▒▒&▒U▒▒1ϗ▒▒;▒3▒¤▒'▒▒▒▒r▒W▒E▒?▒2n▒'~9▒▒Ne
+▒.▒:▒▒z▒▒▒▒S▒▒4#(c▒▒▒U▒U▒Vj▒5,▒▒2!2▒▒ê ▒▒*▒8▒▒▒L▒▒▒U▒j
+▒▒▒8▒W▒▒▒▒▒(`▒▒J)▒▒▒▒Oei▒u▒▒ϲ▒B<z▒▒▒ۘFP▒dysFm8'_▒▒Q▒$i▒M0▒▒sL▒w9*7y▒P▒&▒-▒▒73▒W▒2Q▒=T▒▒t▒îJ;O▒▒6▒I▒8▒0{▒▒▒▒jss"▒▒
+▒Q▒▒▒p▒ ▒▒#▒D▒C▒▒▒y
+▒▒▒▒Ȍ򓜿▒B▒▒X▒▒▒4▒▒▒-T▒?▒n▒_y▒▒&▒▒▒N▒K▒▒'▒▒▒▒▒8▒>K▒OR▒▒9̨▒▒        ▒h▒4▒H▒6▒a▒▒p P@▒9▒А▒\9▒▒
+▒;f&▒(▒ʩ▒C▒▒)▒▒g▒▒{(N▒;▒▒▒▒▒(N▒;▒▒▒▒
+                                    ▒(N▒▒u
+▒s
+  ▒9▒Tv▒L/{▒,▒▒▒▒z('▒▒{ ▒z▒▒P▒▒▒
+˲▒-▒7.▒5▒B▒/E▒Q▒`▒▒▒▒袾▒{▒O▒B?▒H▒▒▒:sU▒▒A▒Tuw^wP(@                                                                                                                                                                                          젎▒▒Bz v[wd▒4
+v▒
+▒▒▒?hL▒&▒▒      ▒▒▒▒Bh▒4~К?hM▒&▒▒0L▒ ▒▒▒jZ?▒ ;)vR쾈▒)vRRDvR▒▒▒W>s▒FJEM▒▒▒4pF▒▒x
+▒f▒]▒▒l▒)▒<N.▒\b~I▒\o6▒nS▒!▒7▒BS<Ds▒▒ wWQ▒|▒a<Ӹ▒▒3▒(yE▒J▒▒sC▒▒ӕ͆▒ʫ▒dg+$G▒|▒S▒X▒▒uW7F▒
+▒&▒▒▒G▒i_▒▒c▒)▒▒▒ì▒▒V▒B▒▒▒      ▒6▒▒HٓYtFq
+▒▒f{'l▒▒▒▒▒g▒▒&▒:▒*▒d~▒#"▒▒i▒▒VN▒t:n>Q▒^H▒
+                                          ▒8ۗ▒_
+▒▒Ȣ>P▒▒▒G▒[▒,º▒▒H▒▒ND▒P▒▒ӗ9jQ▒▒%%▒▒▒ ▒8▒^^▒▒▒▒44KA4g▒▒▒^▒Q▒
+                                                           ▒▒▒▒37▒Hm▒7%▒M▒▒?▒R⩲▒5Ģ▒▒Q8▒▒▒E▒sD▒K<▒Fd▒3qW
+▒▒▒▒^Y▒hT#Rg▒▒f▒+▒"Q▒H
+▒▒ؐ▒
+yF▒M▒▒YSp▒▒4▒e▒j▒%▒▒▒T'mDu▒#2P▒7o▒▒▒'▒▒▒▒▒љB▒▒v▒▒U▒ȏLOA▒▒▒nd▒▒u▒▒▒▒nӨV▒ݲ4▒l▒mZӟ4e       ▒Q▒8    >'▒w▒▒▒▒▒E▒!▒ʋ▒rFd▒▒▒Ez▒▒▒};▒▒▒g8▒▒Nh▒▒
+▒▒▒▒▒▒2!Fwu▒2.▒F`.▒6▒▒FNj2{n▒F▒+2▒▒▒▒▒\0▒`,p-5B▒ޱ▒▒▒a▒▒*4P#7N▒e}▒▒w2^FQ▒^h▒▒▒}љ8                                                       ▒%-췼Ƥ▒<
+▒,▒3▒q▒c!▒PÓ▒▒Dw.▒▒▒▒F▒n▒-=J▒Tfך▒▒▒+▒l▒l3▒5;▒#▒O▒o4▒UQ▒▒▒▒▒j▒▒yQ▒6UE+▒,0▒ƨvN▒▒p▒▒Y!▒▒B▒-▒6▒2d."▒;$g▒\'K▒▒59d▒`▒▒Y▒▒sP▒:▒7▒▒S▒▒q▒9.5<▒▒r%▒▒1 jT)▒J `▒▒Ӄ▒$8\k▒@▒̔g;h▒▒y▒l▒;(▒▒▒h▒D@&▒S▒b▒▒Q▒!▒8▒D▒T▒
+▒FSONNOO▒)▒▒8▒▒]▒)0▒#▒▒▒▒▒@wR▒{▒▒[ܧ7▒Njs{▒59▒▒^&@e2▒b
+
+W▒t▒▒E
+▒Q▒▒5Fj▒▒▒▒;}▒vv*;W▒j▒`▒▒▒vG"B▒؍▒
+▒▒:CDgS▒▒y▒y7▒▒5pՌ▒▒G▒▒F▒w▒:▒▒p▒;p&Ѻw▒▒ݝΦ▒▒▒6▒▒▒▒I▒▒▒▒▒* 01!@APQ"2`a▒?▒5▒▒Կ▒▒
+▒B▒▒▒▒;/p}a▒F▒`▒▒0▒▒8▒  ▒▒0=B3-▒F▒h▒ת▒▒▒;(ò▒;(▒▒▒;(▒▒▒;(▒▒▒;(▒D              ▒%_▒▒▒_▒X\▒▒▒{U▒h▒▒▒f/"▒▒v▒▒QEQD▒▒(▒▒(▒;YEQE▒%▒▒ťl=Ŧ▒▒*▒#▒ztQB▒[▒▒s▒Ͻ▒▒▒▒▒▒VY{/io߲▒▒"d▒=7▒▒▒▒^▒▒l▒C▒K▒Qb▒mw
+ ▒                                                                                                                                                                                     ▒▒▒H▒▒%▒▒
+SlU▒▒u▒▒8▒&▒▒ ▒#7▒▒!�f▒k▒m▒
+▒▒7▒T6ߦ]▒'▒2▒!R▒▒T▒E    ▒  ▒OEp&▒▒▒▒    ▒c▒Jhp▒k▒$▒G`@ B        ▒▒'
+▒▒▒▒6▒3▒S▒Z▒j▒.▒J՘3]▒▒▒▒X▒e▒▒▒֕▒u▒▒Ck▒▒;%▒"Xh▒Ũ▒▒▒CJ▒▒▒▒_D▒▒▒!▒$▒▒:▒▒▒▒e▒▒E▒[▒▒▒▒%▒▒Iv▒▒*D▒J▒▒▒▒&,▒{▒cb▒@v▒7n▒▒▒▒▒▒▒[    ▒y-▒▒Vr▒▒=Kr}▒mH▒HqIk▒▒9▒▒▒/&2▒>X▒)▒
+                                                                  M▒▒8rZ▒▒▒▒x▒Z▒▒▒Eh▒E▒▒▒▒▒▒▒{▒▒▒▒                                                          3mDZ؇▒▒y/▒▒fԙ▒6▒▒DJ▒ȊiyeԈa(▒▒npM6▒▒u▒,▒um-
+==> /home/yudhas/public_html/assets/images/blog-1.jpg <==                                                                                                                                             S▒▒▒щ▒,?▒<t▒'▒|▒Q▒0▒I4▒P▒▒0▒▒▒▒▒YIq▒▒▒▒▒\i▒bcBd▒IK▒1▒▒)▒▒x▒▒▒▒AK▒x"ڑ▒▒+▒ ▒▒=▒~E▒▒▒▒▒mj▒zo▒▒▒▒▒P▒#▒▒d▒▒,.▒-▒▒▒IaU2)$|J▒▒
+9M▒<)`▒a▒▒$E5b▒1[▒B▒^▒▒(▒:▒H頑Դ▒Xs▒
+▒▒▒▒'▒-+▒▒O▒▒id▒+$Y▒YW▒▒▒Ҍl>▒<b▒v|j/Ȓ▒$▒t▒N^Y"<QJ6▒▒gI6>Ly▒A▒t▒▒▒▒+E▒▒i\▒˲Vc▒9?$▒m▒▒▒▒5▒S0a▒*▒˻
+                                               ▒J▒▒▒▒51m!▒R▒Y/E2▒,▒
+>I▒)▒G▒▒▒O▒▒T▒▒AR.ކwi|n▒▒QEm2\▒H▒v[ln▒▒▒▒Z_▒▒袷▒EQZ▒*▒,▒*▒▒Z▒▒BC-▒ﭵ▒m▒▒▒B▒|1q▒▒y-▒'▒l<▒▒l>▒X▒▒Q▒P▒x▒oK▒ؽ▒▒▒▒&#▒▒S▒B▒▒Z
+\l׮▒-▒▒▒▒(▒▒(▒▒(▒▒QEQYR)▒[)▒~▒▒▒Hd8▒y+EeY,▒▒QH▒QH▒;▒>▒Qi~#▒ky}
+▒▒▒▒_▒N▒ݖHL▒▒\▒▒ʅƕ▒R▒[+ּ▒-m▒!▒xy_▒▒▒▒1▒Cb<▒gq▒VH▒,▒▒V^헴▒▒3K5η▒b:▒▒▒+Ek▒▒▒
+xe▒▒&VkK▒z▒6-(▒▒>=W▒▒-kc▒▒w<▒Zۗ▒▒▒▒q▒▒z▒ܸ▒▒еÌ▒▒▒y▒o▒2▒▒▒-Q▒R▒|▒>H$▒Ɇw▒▒▒▒~▒▒▒;▒|▒>H▒$▒▒▒▒▒!▒>H~ϒ▒▒▒C▒|▒▒g▒▒▒T▒▒▒Y>▒Ί+J▒▒^▒▒Z▒▒[▒▒^▒▒Z▒▒▒▒-+yoYh▒▒kZ▒▒▒Y-▒.4=K?▒▒. 0!123@Aq"QaP#$▒?▒▒▒▒▒2▒▒>f▒▒b▒qp▒B▒▒o}󟕡2▒>g▒▒▒▒▒u▒t▒
+                                                                                                                                                                                                                    駑Z▒▒▒▒uh▒}7▒▒▒▒▒▒▒▒
+6▒b▒▒U▒▒▒▒▒f3▒▒(▒n▒▒▒`▒d+/x▒▒
+                              ▒
+                               ▒
+                                U▒▒▒婬?Q▒!T//////!T////
+▒▒Xb0▒▒`▒▒B▒#▒▒%8▒i▒wi▒z▒d0F▒▒QxQj]▒▒y@Z▒miݧ▒▒q▒0▒▒▒▒▒w▒▒▒;m1▒U▒▒`6iw▒}▒
+(B▒
+!
+ ▒▒7N▒X_▒?▒n▒▒XPc▒զ▒▒
+▒
+Ft▒▒=Nȸ▒_▒Q▒▒;@OD▒▒▒ۢ▒A▒2▒▒KO#▒▒*▒▒,▒(▒h▒i▒▒p
+\!▒▒(▒cgw▒▒P^C▒▒>▒▒&▒0Sj▒▒▒▒▒p▒F▒6Z▒▒U▒B▒@▒▒▒▒3▒▒▒@(Qa▒C!▒▒▒O▒▒▒EF▒Ε▒▒▒▒NL*`4s▒_▒l▒G$▒}8b▒▒z▒@▒ԭ~▒▒s▒;4▒▒=N▒▒▒b=S▒4▒%Ҹ▒1.U(q▒
+▒-=|▒CSy6V▒k8▒Dl▒▒(n▒q▒7▒▒▒t▒▒}▒X ▒▒▒<▒z\/▒▒T▒9▒s▒58▒H▒UZ.{▒UӾ▒▒X▒K▒#▒▒FC▒▒g
+=
+ ▒▒a`aNsY-*▒▒2▒R\▒T▒    ▒"▒y9<▒LE▒2▒▒▒L▒▒]▒{▒▒▒
+=MN▒ƶ▒rcnhi▒9▒o)^..%q▒6▒        MU▒tUe▒pN▒;▒▒wq▒lŅ▒
+}MA▒eJ▒▒▒▒T身ZZ▒▒PU& ▒M▒#M▒
+▒XDUR▒<>▒(▒;▒▒wqB▒1▒
+
+                    ▒▒▒n▒▒▒Ԋ▒▒▒\\▒Z▒
+P▒▒▒@▒K]▒S▒▒▒
+             ▒P|▒=▒▒r▒F▒ks      ▒p▒*▒▒▒▒▒▒▒=J▒"񀰼(▒▒▒▒▒7▒p▒▒M/q▒▒▒!▒D]*▒v4▒L▒▒▒_▒▒M▒
+                                                                                   V▒▒{▒▒a▒.▒SxP▒▒!▒X\z▒▒;
+▒L▒▒5YP▒ױ▒▒▒"▒A▒▒AM▒'▒▒▒m8▒*▒▒▒▒▒P`{▒J▒h▒!▒▒▒w▒z▒▒▒
+▒Q`▒Qx▒=▒▒
+IS▒▒J▒`▒▒▒Z▒▒uL▒K▒▒▒j▒▒xG▒▒▒Skp▒▒*▒▒
+▒▒▒
+▒▒▒▒▒▒l�
+N▒\\!x▒U\▒I▒G
+▒"d)▒Wq�{~Bw[B▒▒qa`▒▒Q▒1▒ܡB▒▒▒У▒▒▒▒bcS▒b7▒:B▒`+\▒L▒KX▒▒U.▒O]▒▒▒uG▒▒o▒L▒ܢlyp▒▒▒▒|▒▒Qb▒▒b▒\▒▒▒wmij▒▒r԰▒F▒3▒▒Q▒▒3(▒"▒▒
+(�f▒p=W▒8▒wHT4▒▒▒▒oQ2g▒▒▒o▒=JB▒
+!
+▒n0▒▒ݹOT=▒▒▒j~▒▒
+▒'▒▒▒!j>c~B=▒xX^▒;▒▒▒wg▒z>c~Q▒p▒▒▒▒(@ZQ▒
+
+l▒▒▒/K▒|▒▒xX▒,
+▒b1▒▒▒▒6▒▒w▒▒
+▒C!q▒▒j▒a;▒▒▒
+              ▒B▒▒Q▒▒▒▒▒+▒▒"▒▒▒+▒▒"▒▒▒▒▒?▒%IRT▒ RT▒%I\ԕ%IT      ▒▒▒▒P▒▒▒▒(▒▒wQ▒}▒c~BwS▒8E▒c(Q▒▒▒S▒n▒O▒3▒'▒ .)l▒▒-▒yS▒y▒▒M0ID▒▒?▒5▒▒jr▒2▒▒7▒;▒C!▒2▒E▒F▒܉r▒▒▒Iq▒e$J=▒;▒▒T▒!▒UN▒▒A▒9▒▒▒
+?`
+x▒      Mks▒▒7▒?▒▒-▒▒ 2▒j{▒▒u▒h
+▒L▒$BE▒6▒▒P▒▒*k~Bwq▒B▒F▒Xa
+▒▒▒▒▒ܸ▒
+/h▒▒▒▒▒y▒▒O▒6▒Q▒▒▒▒▒W▒s<FL▒d▒▒ͩ▒▒▒t<▒▒▒9#p.dl6@▒6b▒▒▒▒"▒▒&2ka▒쀡F▒1▒)▒▒1B
+▒▒▒▒=U1▒)▒▒FaE▒b▒r-▒0▒
+6▒▒1▒)▒▒!▒Qaqqx▒h▒-W▒v!E▒B▒▒P▒Q▒▒▒qb(▒X\^n▒AV▒>▒▒▒▒*▒▒▒▒~:▒▒/▒U▒▒▒▒▒▒▒}_▒~>▒▒ª▒
+▒▒^▒Ƣ▒*▒hj/▒▒▒¢▒}E▒▒▒▒㪯▒▒_▒▒▒¢▒▒▒▒5▒▒▒=F▒▒PCq▒▒▒B▒ap▒▒X▒▒▒І▒F▒
+▒M▒▒F3▒XB▒
+0▒maF0▒aB▒
+7B▒ņA
+     ▒h▒A@▒c▒..▒▒ 1▒▒▒▒^/▒▒@(▒o6▒▒@b\b,06▒z▒\a▒"▒▒▒A
+
+        ▒▒▒
+==> /home/yudhas/public_html/assets/images/blog-2.jpg <==
+▒H:(F>Q▒y▒wt+W▒▒k;▒▒ȿF▒▒▒5▒!t▒▒▒+J~;j▒آ7▒(z▒E
+                                             ;aW▒▒*▒`H▒\▒ECėr/<Eϕ*n"u▒pBT
+▒▒z8_▒"▒▒<▒R▒?8"▒▒▒t▒dO▒68t▒bB▒g▒▒o▒f▒▒{▒▒b▒▒   mf▒@▒m&▒[Ue▒[eo5=-z▒▒▒▒"▒wu▒s3V{MhZi▒▒▒\HtКA▒P▒Vk▒J▒S▒^▒uaŹ▒6(V▒▒A▒▒:>▒>▒▒c▒▒▒աYV▒L▒f▒X▒R▒T▒▒85k▒#▒ܛ%_▒ȧbծ▒I~▒▒▒sh▒d
+▒▒h_▒g▒"▒hD[▒v▒▒▒▒u     fC▒HƝ▒G▒*▒'▒▒UzK▒▒=50▒▒▒Ixܚ[▒t▒▒Ko▒ew▒▒zd7▒▒▒V▒-▒▒▒9▒x肜ً▒▒%Q▒Mu
+
+▒▒▒,▒x▒▒▒D▒▒(
+▒▒▒▒u&▒▒        ▒▒gxbi\"i▒I▒▒▒'▒P▒▒$▒|▒U'A9
+▒▒▒+k▒▒▒▒e7▒▒jR=G!IU▒▒W                                                                                                                                                                                                         ▒LL?3▒▒▒z#E▒e▒▒▒▒▒▒�j▒/Z▒b▒▒▒5▒j01Dc&▒A▒▒▒▒g▒▒铒▒x.n${▒▒8zf▒▒y▒▒▒▒'▒h▒QT▒b▒brG"▒▒▒5▒▒8▒~)▒p_▒Mq/3▒N}6▒{▒A=▒\▒d|▒▒▒▒▒▒S▒▒6▒A▒=+▒IJ٫-~▒▒ej▒▒l▒▒a▒▒▒C ڵ▒p▒e#▒▒▒▒f▒▒▒▒▒`i]▒▒z▒▒▒~▒1H▒▒▒XF▒▒Ғ▒s▒▒W▒▒V:▒à▒▒▒4ȏ+ۦ▒▒▒▒▒▒x▒V0vD2▒▒▒p2▒]▒▒&▒▒{▒▒Ko$▒▒
+▒▒mMmBp▒p▒▒iU,▒▒▒o&▒Fh▒M▒}P8▒,▒&▒ᠹI▒+▒▒▒5ʑ▒Z▒J▒ybɇ@▒9c▒}B▒J▒▒
+                                                             è▒▒Z▒%!▒|▒▒#▒y'▒▒@▒(▒H▒_-4▒▒9J▒▒▒▒
+▒Т▒W▒I▒▒▒i▒X▒▒q▒`
+▒▒▒i▒>▒▒Ĳ▒▒▒TA▒▒▒8▒z▒▒▒▒D2▒4A5▒K)▒W▒8▒<▒O▒B▒▒+▒▒m▒▒QE▒▒▒AMq5Ŷ▒
+▒t▒▒mp\▒I"▒L▒ɵ_▒▒▒x▒▒>▒N▒▒▒\I   ▒,▒Eqŕ▒
+▒▒n▒▒0▒▒▒g>H4+▒E`Ps_#▒▒▒#▒▒O▒ʭ▒▒▒▒V▒)▒▒ƍ)▒n▒▒▒▒▒S▒▒▒▒▒▒WW7▒▒▒
+                                                             h▒4MFK▒C횀▒Ԯ
+▒,\▒▒▒
+p▒      u▒;
+           ▒▒YDJ|▒▒
+A▒▒▒▒▒[W▒▒▒▒w▒O}▒G:▒I▒▒b▒n▒▒F$▒▒▒B▒▒▒▒Ϛc▒|▒▒d▒▒>▒{▒▒u▒*▒▒▒L▒ʙAʝK@Ix'▒H▒躢Z▒y;▒\▒▒,Ŭ!Fإ8▒!▒▒ U.▒▒▒X▒H,Ź▒▒       2G▒R▒U▒9▒▒▒j▒E▒9▒▒|▒R▒
+▒ϕ▒8▒ȵSs/Ip▒M▒                                                                                                                       7▒▒6
+sGbw=▒▒C4▒▒▒▒▒▒▒p▒ Vh▒▒▒▒▒▒▒4▒▒Ko▒▒6▒▒S▒]h▒&gW▒b▒▒l▒▒▒@▒۱m▒▒▒▒^F`uK▒R▒▒▒▒J▒~D▒r▒▒▒F▒▒▒▒dͮ\▒ܪ▒]▒6▒ڢU▒▒%▒▒▒▒▒▒g▒<B▒▒Y▒E▒eƓ4 ▒7i▒▒3oh▒▒▒▒5b▒▒x▒lx▒94޻qZ.▒4▒o▒▒&▒▒▒O▒ɵs
+▒▒▒▒Y▒
+▒▒▒▒Ԟ"▒IG▒▒h5$▒▒dե▒֬-/▒P]▒       ▒4՘rK▒'▒▒J▒84N]^Y▒▒)SL▒▒r▒▒?F▒@▒▒Mx▒
+▒b▒▒s▒▒{▒▒
+▒▒!R2▒,▒c鬐E.>▒▒▒m▒▒J▒:▒D▒▒
+▒▒t7k▒l-M▒]#^▒;kZ▒▒▒▒Yػ▒D▒v▒▒"▒.▒+▒▒q;L▒
+f▒▒jW▒▒▒▒▒J▒▒▒Yb▒▒PL▒▒S▒WLx#▒oS▒G▒F▒ξ9z@ux▒
+                                           w<▒▒b▒[▒▒▒▒$2qm;▒";▒▒▒▒▒▒f▒▒▒▒a
+G9▒T1▒j1▒▒g▒9o"▒(0▒▒{&▒bR▒X▒▒▒▒$▒7쨨▒▒k䚷^^▒U▒▒_[▒▒\▒▒▒b▒▒▒)W▒▒RW▒F▒▒▒9ù▒▒Kś▒ a~▒$▒▒(5{▒▒▒▒S▒▒~▒▒y▒▒w▒▒V▒▒
+                                                                                                          8
+j▒ʳF▒▒▒N▒c▒h>)[5▒▒Ed▒L▒▒y▒▒m▒▒PjG▒▒▒▒Zg▒f▒▒I▒▒▒▒U▒▒▒&
+▒▒p▒^▒H-mA▒▒▒▒▒V:▒
+b▒VE▒▒▒1;▒X! R#P▒▒▒▒dn@▒I▒U▒2¼iA)@▒A▒A|▒
+▒j▒▒i   5=▒N▒ܚ&▒h▒q▒vK8▒ϩ_▒▒▒B▒▒▒ge4v;Y▒▒RK▒(▒hœ▒▒▒2▒▒E▒p;3▒v▒▒zW▒▒5iy-▒s▒▒[▒▒N▒▒▒>     ▒{)▒▒▒ғB▒▒▒46▒M▒▒FѠ"i▒
+J#/▒H▒▒▒H▒▒\▒Gn8h▒
+▒▒+R▒$▒)\▒▒A-▒▒$▒N▒▒▒▒n▒EE▒▒fT▒ic▒D▒▒_U▒▒▒2▒▒E/*▒▒4▒▒|؊▒▒
+f▒▒E<K;▒F▒▒H˕U<▒s▒FL▒▒|▒▒8▒▒▒1▒▒tk▒▒Ћ▒▒;▒▒5▒V▒~▒0S▒͌▒▒Nw=▒zܚ▒f▒▒9▒X▒ZT▒u▒▒.▒▒▒▒▒Gp▒▒R5+▒܈▒▒▒▒՜▒h~?▒+-azS_iK ▒^▒,▒▒▒R▒▒`▒▒ڐI1▒▒1D▒▒▒▒▒▒4▒▒Sʱq▒Vwy▒C򶒟▒I+▒Fj▒▒▒▒▒▒▒▒▒WP▒73\▒X▒lw▒ךֵ#{7*,?▒▒▒▒▒i▒▒▒v'(▒▒ӵ▒▒MXk▒/▒▒▒<Q▒(P4▒▒▒
+                                                                                                                                                                                                                      (*2Q▒▒▒-▒^▒▒i▒Cֶ▒4P▒▒▒O{rApb▒
+▒▒L▒▒J▒▒-
+▒▒j▒D1▒ZOJdʒO▒▒▒▒B▒▒)c▒▒mw&ߑ▒I▒▒▒;cqC▒r▒U˰Ȣ|nk5▒'bhy▒▒▒p=▒x b2.▒▒m▒▒զ▒l▒▒▒Cv▒4▒▒d4X▒;▒▒▒\[▒▒#4▒4R▒▒诼▒▒▒▒▒K=+▒>▒▒Z▒▒o▒h▒$6▒t▒▒*▒▒¨▒▒.▒▒^▒;T▒#▒▒▒\▒6▒▒▒▒vc▒▒)]A▒s▒▒▒▒{$2p}▒▒▒qI#ByG▒|▒▒▒;</▒▒Ia▒2DwI
+▒▒▒▒▒▒|▒▒Vk4▒▒▒▒;P▒▒▒▒FK▒ Ԟ▒
+                            ▒▒▒▒Z0}▒l֧x▒▒3▒▒▒95▒▒▒▒▒▒▒▒v;f▒▒X▒]▒▒▒J▒~▒▒3Ty$Ԥ
+/\▒֢▒w▒▒󇈥f▒▒cR▒▒my!P▒▒▒4}Q▒▒▒_▒Ǿ▒▒▒▒▒I▒F6&▒▒K▒'bkh▒С▒▒▒ʷ$ҾL▒Ds▒4W+▒▒ёDwKJ0▒:[G▒M
+▒▒H▒▒▒▒R.)*D▒4▒gɞ{{▒▒Ӕo:b▒▒▒zL▒c▒֘I▒.▒▒h▒▒▒▒K jǊ▒b▒X▒V7  ▒▒ܱɢv4!4c㲊#▒▒+▒▒U▒▒5▒▒f▒
+▒0▒zYBY8▒yq@ҵ▒▒Ն▒▒r8▒▒▒▒▒|▒PiøPZ▒▒M▒6&▒@▒ɟ▒Gnw▒ ▒F▒ȥ▒i▒T▒
+▒aOh▒Vz▒▒M▒4▒▒▒rH▒▒▒▒▒#5s`▒▒▒▒xO䴭▒R▒▒▒f▒z▒ՊRi▒▒Tx▒n8▒▒▒/j▒▒▒▒c▒;▒B+▒▒▒▒▒}P▒▒R
+▒▒▒p▒▒EX▒▒▒_$▒܄▒▒▒
+▒֟▒"kG▒oˎ6>▒Q▒▒▒$▒Sj�▒X▒▒ߍ▒▒▒G▒g▒Vh▒▒▒l▒▒▒▒▒▒Š+▒h-▒g▒=R▒w▒ѱ▒▒=Q8▒'|▒+"▒▒▒▒h▒Y#Ж▒▒▒▒▒▒▒▒vXY▒C)_y▒Vh▒▒i{5▒f-'▒܎▒▒▒(▒DQ
+|▒)▒▒a▒▒Ŏ▒v▒▒▒kC▒/▒)$▒▒!Y▒Kq▒▒X
+m▒      8ɚM<a▒H▒R▒P?▒;▒▒v4h▒▒>▒6>▒`▒&n▒Jͺ'▒-▒_(▒▒b锡▒▒N)▒<
+%f▒▒▒▒▒▒T▒64=Vs▒▒▒h▒g(À▒3N▒▒)Q▒#ך▒j▒~▒▒▒▒ju▒▒q▒▒~▒$qlGԧ▒▒؎@▒▒▒J܉▒xq▒;▒▒v;▒0▒▒B▒▒▒▒▒▒▒EO▒▒▒,) ▒^▒=3▒'▒▒sCDc)▒▒▒▒▒▒B▒▒{
+&▒▒▒▒QJ1洋R▒▒=▒▒P▒[h▒▒⛯5▒▒3\▒▒T▒▒B:,▒▒▒▒Z.M▒▒▒▒v▒▒▒@n▒▒▒▒S!▒Ⓩ▒%n~
+                                                                 ▒▒iE(▒hL▒ӫx1▒▒;&▒F▒▒▒▒<▒▒▒▒(▒▒▒zUc=▒۰}.▒▒▒▒▒LIW▒ś▒|▒▒(
+v▒▒ӱ4MD▒C▒F▒f▒▒▒
+▒)▒Ϧ}▒ć9,܎▒)V▒V▒g▒9▒`=▒▒kW▒!Ee▒▒▒▒M*▒4▒3▒▒▒▒▒ė▒9▒▒▒p▒▒ Y▒I)▒▒E#▒▒▒q▒▒A▒X4;ڍ6Ǽ▒▒64=n▒▒&}▒dP▒U$▒46
+▒w▒▒▒:ͪ▒▒<▒b▒g▒▒8▒▒!                                                                             J)iVfY  l▒sB"}kZ▒▒G▒i▒K
+▒▒▒▒,▒-▒|▒▒;@R▒Q▒H▒▒6▒T$▒%▒▒▒^▒O#▒r▒;▒▒̬YW▒▒%▒%▒O>"▒▒▒▒▒b▒▒▒d\YKe▒>▒▒▒▒Q▒▒i▒▒▒\k▒@}l(P42NƸ▒R)▒E▒B▒R-iV▒i98▒#▒P▒x▒▒|\▒Wl▒*▒=2▒{▒/U▒ږ<▒▒԰▒▒▒K ▒=▒8▒▒~▒k▒▒▒▒▒▒K▒▒▒▒P▒▒▒_▒X▒(
+AV▒gl▒F▒Ƶ;ł>
+            <▒▒4\
+d▒ ▒+q▒_▒▒▒(▒8▒Ur▒▒rv[▒▒}▒▒▒▒N▒s▒▒E▒▒/q▒$4R!K▒[ʬYV▒▒▒▒▒▒RӪ}▒1Jnr▒R+▒▒(F}55f*▒\▒E▒▒Z▒▒?/`▒▒▒     ?-▒,▒X<Zjg▒▒▒!xg֒▒?-▒
+                                                                                       ▒▒,▒݋▒䬅)u"▒▒▒nU▒Q▒▒˹W▒Vaz3▒▒M▒▒x▒▒▒J
+                                                                                                                            ▒▒}▒▒▒▒▒Ez{▒4▒$m▒>▒▒▒▒𧈣▒d3!▒D▒▒ːІXW
+▒D+ݖݜ1~He▒▒<▒▒ڷЋ▒▒پ▒▒>▒
+                       4Ycw▒9(~▒▒3▒XUG?񃫿▒▒▒l]wx▒u▒▒ýIM▒▒▒▒▒▒▒,▒-▒▒;
+i"▒▒I▒3▒A▒/7x#▒*9w▒G▒G?#▒W,▒}▒h▒▒|▒W▒/▒
+▒▒_▒~▒]:/셶▒3m▒4o▒)R▒ޅٻE▒▒H▒)▒r*▒5▒w▒▒Y`▒▒▒▒▒"▒▒▒*▒)▒▒r▒▒RCn▒T▒J▒:▒hU,/▒▒W▒▒▒-#e▒֝▒6)▒▒`Ј▒Z▒▒▒▒R▒;▒▒▒ڢ▒▒l▒L▒Sy▒▒G▒b▒š▒x<▒▒AɌ▒▒▒"▒▒▒N▒P▒▒K싹O▒n▒▒Ǉ
+]0Y▒YjY▒▒▒▒/
+            !▒w▒▒m▒▒Nh▒▒R$>g▒E▒▒ز▒▒▒▒w_▒▒;▒e2▒▒▒Lb▒▒Tg▒W]O▒▒[▒▒V▒W▒▒9▒|▒m▒▒▒sb▒▒B-
+▒v_B▒▒.;▒E!▒X▒+▒▒;▒▒\▒9▒▒▒L▒▒|ya▒▒s<]]߰▒V6X)▒▒Nb▒▒▒▒N4▒"7
+_▒)▒▒▒▒▒)r+▒X▒▒z▒i▒▒1=▒▒!▒v▒-#Vd"▒▒ˮGX▒▒Xm▒▒8▒▒▒u,9▒▒b▒;lҙ▒▒{
+P▒\=▒▒▒▒c▒▒▒e▒▒<]▒r▒▒^}9O▒lI▒▒▒2        <▒▒s▒f▒Eݽ▒▒)D]▒f▒,o𱤬▒▒▒M▒d2}ݛ▒fwE"B▒tl▒▒w▒}8▒(▒(▒Ъ)<▒ջ-
+▒▒6,\R▒ͅ▒Y_
+          ▒xeV▒[i▒▒E8v-▒▒e▒▒\*▒6C▒Y▒J7
+                                      ▒5▒_▒▒O▒▒▒▒F▒▒▒▒<▒▒˨▒▒▒2▒▒        ▒▒ȸ▒▒▒▒▒▒;x$a▒▒▒;▒▒▒V▒▒▒՗▒z▒▒n▒▒Uvұd^)
+]▒▒1q▒▒喭▒.▒3▒Էdi▒z2q▒7Ou▒Xlm▒▒▒▒]▒▒Ki▒▒,]h▒I▒▒6▒/▒Ⱦ▒▒▒▒▒▒}7▒▒O▒8"▒▒v-▒▒▒,▒>▒▒▒\▒#X▒▒▒dSF▒4\▒C▒.)▒,▒J▒d▒(▒{▒M▒1If}▒W▒▒▒Q▒▒▒▒▒@▒▒
+▒d}▒Vʣw▒▒▒▒▒6▒▒.̋Ś▒3ֿ▒e▒9▒▒▒b▒▒T▒▒x▒JG▒9▒▒▒▒dt-▒ga▒ê▒W▒▒T▒▒)▒Y▒Yܰ▒7▒c▒B▒H^W▒▒˿Bs▒▒▒▒C▒▒Fm▒HE▒▒▒▒wy▒؊▒▒:▒zt
+                                                                                                       y]▒܄▒r▒Z▒▒߹A▒▒xv]{▒▒▒/▒▒UB▒â▒▒▒V▒▒$<D6▒▒▒▒▒▒▒▒▒*▒▒▒SP▒▒▒Nf▒▒ܪc▒▒/▒▒▒6▒-▒}▒▒▒b▒▒▒lȯ▒▒B▒
+▒▒/"▒▒6▒▒▒^▒|<▒▒▒▒▒T▒A▒q▒DW�▒F͛?▒g▒▒▒▒Ma▒▒▒T93▒$▒▒H▒:?r▒}▒▒▒/▒▒re▒=:g▒▒▒▒U;3▒B▒▒E8E▒▒ރw▒▒]                                                                                                    Jcv▒߹h▒'+▒g▒#▒▒▒^]▒▒F▒▒8▒▒▒t▒K▒▒▒▒▒^▒▒w▒
+                                                                                         ▒\Y▒▒▒O▒G▒▒/
+B▒▒W_E▒▒u▒▒/▒▒▒▒>▒▒/aeu▒▒X▒▒'▒▒"▒dS▒▒▒1▒;▒z5▒▒r,=XU▒Rܪ▒▒9▒!▒B▒t▒▒▒▒▒F@▒O▒w▒▒L▒▒,▒z▒r(▒,▒֨UE}MfZ
+▒U▒▒ʢ▒▒m*▒:▒[Ԑ▒ƭ▒zX9▒1S▒/▒▒6+▒ÚzHt▒WԞ7▒▒bަ▒▒%▒▒+▒▒ؿ▒[▒)Ȁ\B▒0T▒]88▒e2!S"▒[J▒▒ѐp
+                                                                             ▒U▒o_r*Τ3▒
+▒u▒▒▒▒N▒W▒Yh▒y5▒▒▒w▒_▒[▒!▒M▒▒
+==> /home/yudhas/public_html/assets/images/logo.svg <==
+<svg width="185" height="185" viewBox="0 0 185 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 92.5C0 41.4137 41.4137 0 92.5 0H135C162.614 0 185 22.3858 185 50V92.5C185 143.586 143.586 185 92.5 185V185C41.4137 185 0 143.586 0 92.5V92.5Z" fill="url(#paint0_linear_13_13)"/>
+<path d="M137.109 88.3594C137.109 88.3594 137.156 88.4766 137.25 88.7109V88.9922C137.25 89.1797 137.25 89.3672 137.25 89.5547C137.25 89.7422 137.203 89.8359 137.109 89.8359H136.828C136.828 89.9297 136.781 90.0234 136.688 90.1172C136.5 90.1172 136.336 90.2812 136.195 90.6094C136.102 90.9375 135.961 91.3594 135.773 91.875C135.305 92.625 134.859 93.6797 134.438 95.0391C134.016 96.3516 133.453 97.875 132.75 99.6094C131.391 103.078 129.82 107.414 128.039 112.617C127.852 113.367 127.617 114.023 127.336 114.586C127.102 115.148 126.891 115.828 126.703 116.625C126.328 117.188 126.023 117.844 125.789 118.594C125.555 119.297 125.297 120.07 125.016 120.914C124.828 121.477 124.547 122.133 124.172 122.883C123.844 123.586 123.539 124.383 123.258 125.273C122.883 125.836 122.555 126.492 122.273 127.242C121.992 127.945 121.641 128.719 121.219 129.562L120.234 131.602C120.047 132.07 119.789 132.492 119.461 132.867C119.133 133.242 118.875 133.594 118.688 133.922C118.5 134.109 118.312 134.297 118.125 134.484C117.984 134.672 117.82 134.859 117.633 135.047L117.352 135.609H116.93C116.93 135.703 116.883 135.797 116.789 135.891H116.508C116.414 135.891 116.367 136.078 116.367 136.453H116.086H115.945H115.664H115.453H115.172H114.75H114.609H114.188C114 136.453 113.906 136.359 113.906 136.172C113.906 135.984 113.859 135.891 113.766 135.891C113.578 135.891 113.438 135.844 113.344 135.75C113.25 135.656 113.109 135.609 112.922 135.609L112.148 134.203C112.148 134.016 112.125 133.898 112.078 133.852C112.031 133.805 111.914 133.617 111.727 133.289C111.727 133.102 111.703 132.914 111.656 132.727C111.609 132.539 111.586 132.352 111.586 132.164C111.398 132.164 111.305 131.977 111.305 131.602V131.32C111.211 131.32 111.164 131.227 111.164 131.039V130.758C111.164 130.289 111.164 130.008 111.164 129.914C111.164 129.867 111.07 129.75 110.883 129.562V129V128.719V125.555V123.797C111.07 123.234 111.164 122.625 111.164 121.969C111.164 121.266 111.211 120.633 111.305 120.07C111.492 118.898 111.609 117.797 111.656 116.766C111.703 115.688 111.82 114.586 112.008 113.461C112.383 109.148 112.969 104.812 113.766 100.453C113.953 98.25 114.188 96.0469 114.469 93.8438C114.75 91.6406 115.078 89.4375 115.453 87.2344C115.641 85.0312 115.875 82.7812 116.156 80.4844C116.484 78.1875 116.742 75.9375 116.93 73.7344C117.117 71.4375 117.281 69.1875 117.422 66.9844C117.562 64.7344 117.633 62.3672 117.633 59.8828C117.633 57.6797 117.562 55.5703 117.422 53.5547C117.281 51.5391 117.07 49.8047 116.789 48.3516C116.602 47.5078 116.391 46.7344 116.156 46.0312C115.922 45.2812 115.594 44.625 115.172 44.0625C114.609 43.2188 113.766 42.3516 112.641 41.4609H111.727C111.727 41.2734 111.703 41.1797 111.656 41.1797C111.609 41.1797 111.586 41.1328 111.586 41.0391V40.8984H111.164H110.32H109.406H108.562H107.438C107.344 40.8984 107.227 40.9922 107.086 41.1797C106.945 41.3672 106.781 41.4609 106.594 41.4609C106.312 41.4609 106.008 41.5547 105.68 41.7422H104.836C104.742 42.0234 104.625 42.1875 104.484 42.2344C104.344 42.2813 104.18 42.3984 103.992 42.5859C103.617 42.5859 103.312 42.7734 103.078 43.1484C102.984 43.1484 102.867 43.1953 102.727 43.2891C102.586 43.3828 102.422 43.4297 102.234 43.4297C101.953 43.7109 101.695 43.9688 101.461 44.2031C101.227 44.3906 100.922 44.625 100.547 44.9062C100.266 45.0938 99.9844 45.3516 99.7031 45.6797C99.4688 46.0078 99.1641 46.3359 98.7891 46.6641C97.7109 47.7422 96.6328 48.8438 95.5547 49.9688C94.5234 51.0938 93.5391 52.3828 92.6016 53.8359C91.5234 55.1953 90.5391 56.6719 89.6484 58.2656C88.8047 59.8125 87.9609 61.4062 87.1172 63.0469C86.2734 64.5 85.4062 66.0469 84.5156 67.6875C83.6719 69.2812 82.8047 70.8984 81.9141 72.5391C81.1641 73.9922 80.3906 75.5156 79.5938 77.1094C78.8438 78.6562 78.0469 80.1094 77.2031 81.4688C76.4531 83.1094 75.7031 84.6094 74.9531 85.9688C74.25 87.2812 73.5 88.6641 72.7031 90.1172C71.9531 91.4766 71.1797 92.7891 70.3828 94.0547C69.6328 95.2734 68.8828 96.4688 68.1328 97.6406C66.6797 100.406 65.3203 102.797 64.0547 104.812C63.6797 105.281 63.3516 105.82 63.0703 106.43C62.7891 106.992 62.4609 107.508 62.0859 107.977C61.8984 108.539 61.6406 109.078 61.3125 109.594C61.0312 110.062 60.7031 110.672 60.3281 111.422C59.1562 113.344 58.0781 115.125 57.0938 116.766C56.1094 118.406 55.125 119.883 54.1406 121.195C53.2969 122.836 52.5703 124.172 51.9609 125.203C51.3047 126.188 50.7422 127.078 50.2734 127.875C49.8984 128.344 49.6406 128.672 49.5 128.859C49.3125 129.047 49.125 129.281 48.9375 129.562L48.6562 129.844C48.4688 130.594 48.2812 130.594 48.0938 129.844V129V128.859C48.0938 128.766 48.1172 128.672 48.1641 128.578C48.2109 128.484 48.2344 128.344 48.2344 128.156C48.3281 128.062 48.6094 127.195 49.0781 125.555C49.4531 124.711 49.875 123.562 50.3438 122.109C50.7656 120.656 51.3047 118.922 51.9609 116.906C52.6172 115.172 53.3438 113.25 54.1406 111.141C54.9844 109.031 55.8984 106.828 56.8828 104.531C57.0703 103.781 57.3281 103.125 57.6562 102.562C57.9844 101.953 58.2422 101.25 58.4297 100.453L59.3438 98.7656C59.4375 98.2969 59.5547 97.9688 59.6953 97.7812C59.8359 97.5469 60 97.1953 60.1875 96.7266C61.125 94.1484 62.4141 91.5703 64.0547 88.9922C64.7109 87.3516 65.3438 85.8516 65.9531 84.4922C66.6094 83.1328 67.3359 81.75 68.1328 80.3438C68.8828 78.9844 69.6797 77.6016 70.5234 76.1953C71.4141 74.7422 72.2812 73.3359 73.125 71.9766C73.9688 70.5234 74.8594 69.1641 75.7969 67.8984C76.7344 66.5859 77.7188 65.25 78.75 63.8906C79.6875 62.7188 80.6719 61.5234 81.7031 60.3047C82.7344 59.0391 83.7656 57.75 84.7969 56.4375C85.875 55.3594 86.9531 54.2344 88.0312 53.0625C89.1562 51.8438 90.2344 50.6719 91.2656 49.5469C92.3438 48.1875 93.4219 46.9922 94.5 45.9609C95.625 44.8828 96.7734 43.7578 97.9453 42.5859C99.0234 41.2266 100.148 40.0547 101.32 39.0703C102.492 38.0859 103.758 37.1484 105.117 36.2578C105.211 36.2578 105.328 36.1641 105.469 35.9766C105.609 35.7891 105.773 35.6953 105.961 35.6953C106.148 35.6953 106.312 35.6484 106.453 35.5547C106.641 35.4609 106.828 35.4141 107.016 35.4141C107.203 35.0391 107.484 34.8516 107.859 34.8516C108.141 34.6641 108.516 34.5703 108.984 34.5703C109.266 34.1953 109.617 33.9844 110.039 33.9375L111.164 33.6562H111.305H111.586H112.008H113.344C114 33.6562 114.703 33.8672 115.453 34.2891C116.25 34.6641 117.023 35.1328 117.773 35.6953C118.43 36.5391 119.109 37.5938 119.812 38.8594C120.094 39.4219 120.398 40.0547 120.727 40.7578C121.055 41.4141 121.336 42.0234 121.57 42.5859C121.758 43.3359 121.945 44.0391 122.133 44.6953C122.32 45.3047 122.461 46.0547 122.555 46.9453C122.742 47.6953 122.906 48.375 123.047 48.9844C123.188 49.5469 123.305 50.2031 123.398 50.9531C123.586 52.4063 123.75 53.8828 123.891 55.3828C124.031 56.8359 124.102 58.2422 124.102 59.6016C124.195 61.0547 124.242 62.4375 124.242 63.75C124.242 65.0156 124.242 66.3281 124.242 67.6875C124.148 69.0469 124.102 70.3359 124.102 71.5547C124.102 72.7734 124.008 74.0625 123.82 75.4219C123.727 78 123.586 80.5781 123.398 83.1562C123.211 85.6875 123.023 88.1953 122.836 90.6797C122.648 92.9766 122.391 95.3203 122.062 97.7109C121.734 100.055 121.453 102.328 121.219 104.531C120.938 106.453 120.68 108.281 120.445 110.016C120.211 111.75 120 113.461 119.812 115.148C120 114.211 120.328 113.555 120.797 113.18C121.453 111.82 122.062 110.602 122.625 109.523C123.234 108.398 123.891 107.297 124.594 106.219C125.672 104.203 126.727 102.328 127.758 100.594C128.789 98.8125 129.75 97.2422 130.641 95.8828C131.484 94.2422 132.258 92.9297 132.961 91.9453C133.711 90.9141 134.367 90.0234 134.93 89.2734C135.211 89.0859 135.469 88.8984 135.703 88.7109C135.938 88.4766 136.148 88.3594 136.336 88.3594H136.688H136.828H137.109ZM115.031 122.672H114.75H115.031ZM114.75 122.672H114.609H114.75Z" fill="black" fill-opacity="0.86"/>
+<defs>
+<linearGradient id="paint0_linear_13_13" x1="0" y1="92" x2="185" y2="92" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFDB6E"/>
+<stop offset="1" stop-color="#FFBC5E"/>
+</linearGradient>
+</defs>
+</svg>
+
+==> /home/yudhas/public_html/assets/images/logo.ico <==
+▒0~,▒:▒Շ6▒F▒▒▒ ▒^▒]▒
+                    k▒▒▒▒k#▒▒▒▒▒▒▒nVmbn▒oʠ▒ti▒_▒}▒▒3▒F▒▒▒D▒▒▒ɸ▒`▒▒n▒▒O▒="▒▒▒+▒▒▒▒*▒▒.'aM▒_`
+▒(1▒.▒▒▒fp0▒0Cp
+t▒▒▒{V▒▒ ▒lRC%{w▒G{?▒1▒▒
+|߸~▒▒▒U3▒▒      ▒▒:4    ▒▒h▒▒R▒▒
+                                ▒▒
+                                  ▒▒ru▒eDӓ▒▒T▒y▒▒▒▒▒▒(/݄▒▒▒▒▒k▒▒c▒       եD`▒B]▒▒▒~▒Y▒qO▒4▒▒▒أ▒▒4▒-▒G▒▒▒▒w FP▒▒▒▒▒.▒▒o&()▒▒e▒iG▒▒▒e<l▒t▒θ,p}▒{▒U▒ԧs}▒▒▒d▒▒
+▒J▒[▒͛_p;▒@T▒os▒▒L▒F7 ▒N▒▒▒~▒▒E▒▒▒w-▒▒▒▒▒▒(▒▒"▒▒O4=▒'0▒(e֝▒▒+▒A▒2▒
+▒.▒j▒▒▒!▒▒▒▒t▒▒'▒▒d▒O▒▒▒*M▒O▒s[▒▒z\▒▒▒▒H▒▒2▒X|U`▒k▒▒▒▒▒▒▒|▒▒▒▒▒-▒▒U~o/▒▒▒▒>▒%▒ZQ(MP▒▒d▒▒▒▒$▒?f!▒▒j▒A3`▒▒Yp▒▒▒▒৓▒▒{.▒;▒=eo▒▒▒▒▒4▒▒lv▒)▒Z2▒
+▒▒]w▒.p)џ|xz▒yn▒M▒▒▒/(  6▒▒ʿ ▒M▒9LGGx▒▒▒0(G (▒ހ/▒▒&V▒
+▒▒▒▒M▒▒
+▒▒M(▒R▒t▒:Rg▒~▒f▒;W▒▒@I6Y▒▒駗▒▒?h▒7]\▒K▒=LP2lC߿.▒▒▒▒:▒t▒A@ ▒Ai6                                                                                                                                                                             n▒.%▒▒▒a▒▒<▒?▒▒'X1Y▒
+▒@N)Aj▒▒nZ▒E▒T▒&X▒/▒▒▒Aj{▒ۧs▒z▒▒▒q▒▒_`%▒RR`J▒▒>:▒t$J▒
+                                                    8e
+                                                      ▒@▒▒
+줒|lz▒#z4▒o^z▒▒V▒▒B▒▒P▒▒:▒yVM▒=I ▒
+܄▒V▒8▒fo▒.A3
+▒Њ<Ʉ▒V ▒▒f▒m
+(▒,▒#▒▒▒@`▒ʅa▒▒Û▒@W▒`祅
+J▒+▒d|▒▒▒▒▒▒▒+yaP▒▒▒B (
+▒@▒▒    J       ▒▒))▒▒▒/͢e▒▒▒@▒▒▒▒▒y▒▒
+▒▒▒▒▒K▒U▒Z▒▒@w($▒▒*▒▒▒▒▒0▒!▒@P.8▒▒▒▒
+▒tv▒(@m%▒_▒▒
+▒l(R▒▒n?▒▒
+=▒▒▒▒a▒X▒▒;▒@`W|▒>▒▒*▒▒U▒Aĵq▒▒`?▒@ ▒
+                                    ~U▒▒▒▒i▒▒▒▒PS▒▒+▒▒▒@▒▒▒ȅ▒Pʌ▒
+▒l▒q▒▒▒H▒h▒~▒:▒<▒p▒▒Lx(t^ ▒▒!▒▒g▒W▒▒▒o)▒▒OC▒@▒p
+                                               z▒▒C+▒▒▒?▒C▒▒q▒▒5▒▒LX
+                                                                    ▒V▒▒▒A:▒8▒▒\CW▒
+Z ▒
+▒▒▒NG;|uNs▒▒ZqБ9▒:
+G▒▒▒@R▒Ω:▒▒▒H▒_q~[ o!▒G▒▒SuNy▒▒
+▒Z▒'▒▒▒}8
+`▒N     ▒8▒▒▒U▒▒}l▒▒▒▒?▒.▒?▒▒ ▒▒▒d▒-▒#▒O
+V▒▒l▒=▒unqhBq▒@4C`▒▒:▒=`h▒▒Ֆ?▒▒▒P'▒▒▒8▒u[▒▒( ^▒V▒▒`▒@▒8
+C▒:▒▒.▒▒q(K pQ\▒▒▒Ԁ▒▒▒▒▒O▒▒▒▒▒_▒] p1▒▒Ԡ{\~▒▒▒5*▒▒_T▒▒▒pZ▒▒▒b~▒▒у ▒!▒4▒%89▒▒▒=▒▒/▒42▒▒8▒▒▒▒ٯ
+N
+▒▒0▒▒h▒5▒sƿd9▒8}^ ▒n▒}6tI p2\▒▒~▒▒▒(b4e̾▒P▒@▒$8▒RJ▒Z▒?H
+]▒ ▒▒
+     ▒b&A▒▒iȇk▒▒▒@▒#::▒▒▒p$C`0▒.8(▒C▒▒{0▒^▒▒▒▒6▒8▒▒
+;▒u▒@▒`H▒:j▒▒`  ▒m?B▒K▒EꣁO▒|tK ▒`▒@ˡF▒▒▒M!bX▒@▒X▒q▒▒c=p^e
+▒Lh!Z~▒駭▒▒▒▒Ob▒u8▒N▒▒S@9▒@▒Z▒ ▒޸▒▒@▒▒▒q▒▒▒▒r▒F▒7%▒▒▒7▒!+c4)D7▒▒-▒@`'dAoC▒lz|▒$GE
+▒kO▒|^ (%▒▒▒▒▒_U▒▒▒A▒▒2▒▒ ▒▒ AG=▒5▒-▒▒▒ȅ▒B=hS▒▒▒▒▒▒▒0/▒w
+            p▒M▒▒▒▒$▒0▒▒h}~`ve▒▒▒
+V▒~p
+4▒6▒Wf▒Ӿ▒h▒e▒▒y@p ▒ Ix0▒L▒4▒@`▒B▒@u▒$̿E▒▒▒       ▒▒H▒▒▒`9▒
+▒▒▒і▒▒▒▒[B▒▒▒Åх▒s$L~P ▒▒        ▒W▒-▒▒▒▒▒▒A`o▒▒▒▒▒C▒▒▒▒▒+▒▒▒▒▒*▒M▒a▒▒▒▒▒▒▒h1▒KB▒8I8cpY▒8▒>▒▒W▒/▒▒▒t▒j▒▒▒▒▒▒'▒▒▒1▒:▒ <▒▒7▒~▒▒,▒▒$▒▒UQ▒▒▒iK▒▒▒▒▒d▒Ѣ▒▒P▒▒▒▒
+r`▒mTS3>'▒▒q▒▒9QzE
+▒Gׁ▒C▒T(K▒4▒m▒ z▒-Pk▒S▒凾▒^30▒=
+                              ▒▒k ▒Z▒▒▒▒▒Th5tY▒ȄVC3▒ڔ▒▒FW▒▒▒[▒▒b▒9]▒QUq▒▒▒8
+▒▒▒K▒▒▒W▒▒▒\▒▒/▒▒r▒0Gp▒+▒▒▒A▒▒qh't]P▒▒턞▒:PZ▒▒▒4▒▒iR▒/▒▒A▒y▒▒▒▒QZ▒ =▒.4Z
+▒▒      ▒▒\▒h4▒▒▒▒▒▒▒A:▒▒@▒▒▒]▒▒▒▒@▒▒▒▒ ▒5
+                                          }▒▒
+ӣ▒u▒▒▒?@▒By▒▒<▒▒?▒w▒▒▒Uh[▒▒▒▒J▒%▒/▒C▒ ▒▒c▒ 0▒ ▒o0{G(▒:  ▒@6t
+u▒▒RZ▒֯▒▒▒0%9▒plp▒▒>_▒▒▒E܍▒4z▒l▒▒B▒▒▒▒F_M▒▒SZ▒_p}▒▒▒▒▒RCy▒▒pR p]AF▒▒e▒Y&o▒▒Lh    ▒▒▒▒▒ ▒C?C)▒(▒H▒ê▒▒▒▒▒▒▒▒▒▒U#▒H}▒PH;"*▒▒U▒4
+z▒▒▒[▒▒▒U(▒     ▒
+                 ]▒NC[▒▒0▒#▒X▒▒▒W▒m▒▒&▒▒ՙ(▒n▒B▒▒7RS>▒▒н▒7▒
+▒▒▒▒C   PL▒+▒   eA9▒▒(
+                      ʄ~▒▒3▒h9▒▒{ighe▒R▒▒zM▒V^9▒▒g(▒E(▒▒p-▒]LhA▒{▒uc▒▒4▒▒^▒▒A▒C▒0▒^▒8t]▒n@7▒<▒▒u▒]▒.B▒▒▒C{iWX*▒▒=▒▒2▒(▒O;Ç▒▒&o
+y▒~▒Jx▒H▒6▒▒5FG▒▒▒▒`▒▒▒_▒W▒˻▒IEND▒B`▒
+==> /home/yudhas/public_html/assets/images/logo-1-color.png <==
+▒PNG
+
+IHDR▒$▒!▒PLTE▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒n▒▒_+2tRNS
+                                                                                                                                                                            7+▒>W%1 ▒R▒▒▒uH▒ɋa▒▒▒▒k▒f▒D▒▒▒▒pM▒▒▒]▒{Δ▒`▒▒MIDATx▒▒▒▒n▒0▒c▒▒l5▒`V▒LcB(▒▒▒ÍIMZu▒▒HS▒▒▒▒?Ȁa▒a▒a▒a▒ao!
+                                   ▒▒   0▒!▒P▒תw▒▒+▒r̦▒▒▒]F▒'ɒ$B▒!"lgb|G▒▒Gzܺ▒MFhn▒▒&▒▒H▒▒*K
+                                                                                          �▒?f▒▒$▒o
+
+▒h▒▒D▒N▒▒h▒▒▒u▒a▒j▒i/▒▒Ó▒▒▒
+▒9n~)<+▒HPX;`]▒@▒▒
+▒1▒▒▒&RƎt▒▒|)Gx>▒B(▒\▒▒X?▒▒▒꼌▒▒▒▒a▒▒▒▒8▒▒Ӄnr5▒▒▒▒^▒▒%▒▒<▒*▒,▒▒p        ▒^T@w▒▒y▒3▒▒▒▒▒▒▒c3▒▒P▒▒▒Z▒▒▒▒p▒e▒▒c̈Hgyԏ?▒▒▒▒F▒;▒▒ۧ▒:▒▒T▒Gʘ▒cF▒▒▒_;▒▒I▒v▒%▒▒▒V
+▒ؿy▒R^▒ʑSY▒1▒I▒ʙ▒oR*▒X▒▒▒,▒@z▒Qd:K▒▒R^v+▒r▒=\▒▒{▒▒(L▒ۃ▒p▒<c▒H▒▒=▒?4▒7▒*{▒▒[▒▒tn▒▒▒tҺ7Ǹ▒h\αS▒8'V▒▒▒▒▒▒
+▒▒7u▒(
+Et炁 !▒▒E▒EAl▒▒▒c׌5▒▒Ѓ▒▒▒▒T%▒UIwAG▒▒▒▒▒HL▒V.▒▒▒x㘕E<F▒R▒5▒▒^Ե▒▒▒6▒▒▒▒`▒▒▒);*t}▒▒▒}▒j9f▒▒<.▒J▒▒Qe[▒▒1▒▒~▒        ▒       ▒|▒DAٔF▒▒d̒J▒▒5
+                                                                                                                                     ▒6&▒▒,▒=▒q▒.H▒T(▒▒1y▒▒▒▒
+e▒n▒▒P▒;▒}▒S8H▒▒▒▒bx<▒▒▒.Ni▒x▒▒:@▒Up▒▒|▒▒(▒1D▒▒▒]▒▒▒k▒5▒▒n▒ˍߖ▒▒W▒Y*▒▒α▒H▒▒-Ug▒]▒▒..T▒5▒▒▒▒▒/ؑdC?▒▒▒▒uM▒[1ux~▒▒</N▒▒T▒k|y▒▒▒c▒▒I/▒.`hxL▒ȳ▒▒▒▒▒▒▒▒J▒▒e▒O%▒t▒▒▒`▒▒)▒▒▒ɷ▒?C8▒▒▒▒8=mz▒_▒o?▒▒[QQ▒O=▒▒▒▒▒T▒6`2▒_5O▒j[▒*▒|▒▒
+                                                                                                                                                                                                                   ▒{▒I▒OƬn=M ▒▒▒
+▒!▒)▒▒▒▒Z4▒,;"▒1▒5▒▒@A▒▒)e;1▒▒▒▒C~q▒▒▒▒~▒+▒▒]▒(N▒3▒R-▒3▒▒▒▒▒g▒▒▒_▒К▒▒▒▒&▒▒I▒mE▒▒▒▒▒t▒▒m▒r▒▒▒▒▒.▒kbP▒BY▒▒$%J)▒,'&▒wo!Q▒▒I▒6▒7P▒d▒Ӹ▒ay"z▒~▒▒▒.▒CKAN▒▒▒[▒▒▒m,▒▒▒▒▒hS▒▒ㄻ▒A▒S▒_T▒J#▒▒▒▒▒▒N
+▒U
+
+▒▒4▒ַB▒3j▒|sC▒ϭ▒▒XnïշΫ▒▒]▒▒▒:▒▒▒▒$▒▒▒▒ک▒▒▒p▒▒Ҫd▒▒▒&▒▒▒p▒▒?       ▒▒4H▒=▒▒am▒v68▒▒R0z9▒▒Fw▒▒z▒    ▒▒n▒▒▒m+▒L▒▒*$
+                                                                                                              MMW/▒҄եVOFm▒▒l▒tN'7▒t▒ӑ1O▒▒A▒b▒(▒▒▒d▒eVڶ▒▒K▒$ 4▒▒XZ▒{_%▒O^▒`▒▒ED▒d}!*▒os▒AWO▒zS▒KuLwu▒
+▒g▒&▒)▒gR▒!`▒"▒n▒Ԩ;/▒▒▒▒ǐ▒▒▒XjN▒W▒+1t./!▒▒▒`▒E▒e▒Hy▒▒$▒▒▒_▒i▒▒q▒▒▒`▒▒R▒=▒▒▒
+            ▒▒-R▒▒
+                        u▒▒▒;&H▒▒▒G▒▒@▒0S▒@#^▒0_f▒▒▒▒▒▒▒y▒▒hoh▒▒▒n"&)▒▒z▒Q%▒▒&năOб▒y▒▒@|▒
+▒̹▒▒֐▒ad▒▒g▒▒ ▒▒▒▒s▒▒▒0`v▒▒Gf,▒\U▒▒o{▒1▒▒▒r▒▒%▒lX|:▒z▒▒M▒4ff▒n▒0▒d6▒▒>▒U▒in▒▒Mɞ
+                                                                            ▒▒_▒cW05=~=▒6u▒&cqr▒▒▒<S
+▒g#+ةO't▒▒%▒U▒#M1▒▒▒▒▒v▒▒▒x>%▒▒ב▒▒▒6▒▒▒▒F▒▒▒31▒K`▒5▒p▒.▒>5▒֊S~▒_
++vf▒▒<▒/o▒▒#▒1▒#▒b▒v▒t$,4▒II▒F▒"▒▒t▒\▒*h▒Q`▒T:▒A\▒Q▒▒▒L▒▒̹▒>▒f▒.▒▒K3▒z▒▒▒▒
+cS▒)▒d,▒Y!▒O▒▒▒fm▒~J▒iU▒B▒▒3̍▒▒▒o-▒#x▒▒f▒>▒ʬ▒&RO3.▒▒Jwc▒́▒▒w,/<Q▒▒+6▒H:▒d▒xdy▒9Ip▒Q▒aD▒s▒Xb▒hw▒~▒d▒u▒▒#ÉY;P[▒,▒▒*8
+▒▒▒▒`l▒&4'(|N▒֊▒▒ZiսUee▒▒▒([▒6▒▒r*▒▒J▒▒ ▒▒Cx▒j▒▒ȯx▒{▒v▒▒▒▒l24HÖ0▒▒7▒▒ϝ ▒H▒▒V`▒_▒)▒=▒▒v▒"Q▒▒▒▒h▒
+                                                                                               Dʋ▒ў▒    ~_▒▒▒▒▒~▒oڍ▒@▒A▒▒ދ(6▒H▒▒▒
+                                                                                                                                 ▒%ى/▒sNr▒Ӽw▒Ż#▒▒▒▒
+                                                                                                                                                   ▒p'?2▒D60▒▒▒L▒
+                                                                                                                                                                 -h▒▒▒,31▒ʋE)e▒▒▒}▒▒R▒cS▒▒P▒NH▒▒*▒r▒YBGD!▒▒*▒B~▒▒Y▒▒(&▒▒j▒Wx▒p#▒▒HC▒n#i&▒▒▒ݔ95▒▒▒▒▒1S▒W▒*▒#▒̅▒▒q▒▒▒▒g\▒▒u▒7▒7W;▒▒▒▒▒▒>.▒▒▒XǊ▒O▒j<▒i~▒9▒▒ISD▒0▒Q▒▒\▒>Go-▒I`▒▒▒2
+a▒▒▒qg▒▒▒`j▒mmM-R▒,wX).Y▒Sh▒:▒sʳ▒E▒▒Y▒wC|Y1f▒▒ ▒f▒& "▒阝▒▒▒"=▒▒r▒▒▒^g▒▒▒▒9▒▒$▒  ▒ЈG▒
+                                                                              ▒dٙ▒)&▒▒O▒V▒▒4/▒%wc▒▒▒Q!▒}k
+▒.▒D▒▒▒▒▒@▒▒▒pOv
+▒Ζa[▒a▒d▒&▒▒▒DD~K▒,8ޖ▒W\▒▒▒*HY▒▒7<▒▒▒9`+0@▒n$▒P▒)▒{▒U▒G I▒kd%]h▒▒bH+▒▒▒▒▒▒r▒j"▒&▒D>ݡD▒6Th▒▒<H4'$囚▒▒ڊI▒l▒▒▒ ▒▒CtI▒▒▒N▒▒C▒▒K▒ܛ▒c<joU▒K▒▒'▒▒▒3▒s▒BI▒"▒▒▒)"▒▒▒▒▒;.▒▒▒▒}▒▒
+x4)▒܌`d▒▒▒U▒▒c▒▒▒O\▒M!▒▒▒l▒?▒▒+]▒▒#@▒z▒]▒▒ݫ▒te▒▒,▒I3t▒`▒▒▒j{▒9R▒▒▒▒▒
+▒▒▒▒▒▒▒▒nJ
+▒▒<▒Xn▒H▒▒_ ▒W▒▒E▒Sb▒▒׎D\(@▒▒▒%▒K▒▒铵▒▒լd▒▒▒+▒!r▒<kܧ ▒▒▒D"|Jh▒:?▒۶ت_▒▒▒▒'_3FU͌N▒▒90      ▒\▒N▒FGZ▒▒?,▒[ʞs
+=▒D▒▒
+▒▒▒v▒B=▒A▒▒▒腱*▒C>▒(Z▒▒▒ⵢ(B▒E▒:N▒E6▒I:▒▒
+                       i
+▒<9▒▒O▒4n▒▒▒:?▒@լ       ▒^▒P▒▒h▒领▒<▒n4d▒(M'd+_▒▒▒Yz▒@▒hfBg*'%▒▒ɽ▒}▒▒Gt▒▒c*▒<r▒c▒▒▒=_<!tk~▒}▒▒▒^<y▒]▒▒▒I▒▒▒aSarѱE▒bK▒   I▒&v▒I▒G▒▒$D▒▒8#*▒▒e▒=▒▒p]▒zi3;▒};▒mGfS▒>Q▒ջ}▒▒w▒Z▒âr▒r
+E▒▒آ▒Ztu�Z▒▒Em▒a▒▒▒@^k▒▒F▒▒▒▒7▒▒H▒▒▒t>▒Smh▒}*▒"▒▒▒Z▒D▒
+                                                      .▒▒7▒▒▒▒Pw3▒u▒V▒▒▒z▒▒▒O▒ȷ▒P[1O▒_▒V6▒w▒▒▒u▒▒IT.▒G"▒▒▒#▒
+                                                                                                            *Ն▒▒▒,▒|▒J▒,▒▒▒▒I▒䘁▒v▒i▒NEYy▒▒!▒]R▒▒▒▒{1Z▒x▒▒R69=C▒▒▒!U▒b▒Q+Λ▒M▒"L▒▒▒▒▒y▒q▒▒"}▒zs▒ޅ▒qO▒▒▒▒~▒Fό▒▒k▒ͨt2]*▒▒▒iPl▒L▒Cͨ▒▒▒▒ ▒"▒-▒F▒▒0:C!;▒Hȹ ▒▒
+        @▒Y▒q▒SN▒xhtoAC▒st(▒P▒▒!▒ON▒▒f▒▒▒▒SNW▒▒B
+                                                6
+▒n▒▒▒݄▒;▒▒▒L▒
+P▒▒▒▒p▒s+
+         F▒-▒▒Ѧ▒M
+                 ▒o▒▒]▒ؘq▒▒[▒g'b▒~)▒,▒-▒▒%▒o▒^▒▒D/▒▒T▒▒▒▒▒▒+▒▒▒▒o▒▒!▒˩ok▒6▒u▒v▒▒7P▒▒▒g▒捔▒▒▒g▒▒ǈ▒▒▒▒d▒=3Eo*w
+                                                                                                           ▒_d▒Y▒▒▒{;2▒nK?
+▒▒ƽu▒=w▒▒)9@z▒▒I▒~M▒E▒▒ ▒▒ӿ▒▒p▒▒▒▒▒g˂٤"▒#W▒▒:?▒▒▒▒{▒^▒%g;U▒▒Yhd▒Dv▒     ▒▒▒▒▒
+                                                                             ▒և▒W
+                                                                                 U▒LΌTr▒+՟%o▒▒K▒▒▒Pqq▒7▒x▒#▒5
+P▒▒0.4q▒u▒ک<-▒U4▒v▒u;▒M▒^L▒▒sD▒9▒▒]5▒쥧▒▒>▒▒▒sջ9▒
+f▒~▒▒i▒s▒^▒▒;-▒▒▒h,AHn,[▒|▒▒*▒▒▒$▒▒E▒uݹ▒▒▒▒.Q_I[~▒j]▒ӆ▒j▒I▒▒a▒r▒▒R?TWeAQ▒(6▒@\▒ؼ(▒▒▒O▒q<▒zRaV▒y▒U▒▒v▒▒--▒▒;▒l▒j▒▒}▒▒▒5▒;▒▒-▒
+▒
+▒▒Z▒WIdlt▒▒*/▒9▒Ws▒W/▒A*
+9▒▒▒▒Tl]▒c▒▒<x▒▒▒޽L▒,▒▒rf▒%▒▒[▒▒▒-▒F▒5▒▒r▒▒Vt▒W▒▒▒҈_▒▒▒#Y
+<6҅@▒έy1%|▒Ftt▒\▒▒Z▒m▒]fy▒_▒:▒▒?▒▒g▒▒▒
+9G▒4▒d▒▒@▒▒▒    ▒▒▒*▒▒QM▒'▒x▒'▒x▒'▒x▒'▒x▒'▒▒▒▒7▒vg▒▒IFIEND▒B`▒
+==> /home/yudhas/public_html/assets/images/logo.png <==
+▒▒Iϧ~▒▒▒:5r'c`~▒{▒バL&Q,AR▒m▒B▒▒▒▒▒֖▒▒▒▒▒▒}x0▒▒3▒ŋ▒0▒^z▒7n▒▒хK▒Q,e▒.Du▒▒
+▒▒f     =a:VbfJ2▒▒x&▒▒▒H▒=t▒R▒SkT3▒`▒`)▒▒J▒▒t▒▒F▒▒▒▒▒▒Ç▒fۖ▒▒▒▒▒խ▒▒▒t_▒}▒▒~=     ▒▒%HЬ@Z#▒J▒w=ZA▒8▒▒▒Uhv▒q0sY$▒▒▒055▒|▒G&▒        #L▒▒\▒D▒▒▒▒▒׿f▒/~▒
+                                                                                                                                                  ▒J%▒r▒r▒3▒▒▒▒̰▒k▒ς▒▒
+)▒▒%-▒S▒▒▒xo▒▒w▒F▒P▒▒▒?▒▒?▒▒wJ$▒r%▒9▒▒▒!SU▒N▒▒▒|σ▒▒룳▒▒{▒▒▒)Y                                                                                                        ▒ATw▒▒▒Aո▒▒fϞ=
+▒(▒9E▒7▒#▒▒ĝ▒▒b▒l▒u▒B▒▒R▒▒5▒▒▒▒|▒r|▒[▒▒▒▒(~▒ӟ▒P(`jj*▒▒▒▒▒g,?▒MPh▒▒▒e▒L▒lJ▒▒▒▒-▒▒▒3Ya>▒\▒:       ▒
+                                                                                                 ▒O=▒▒3M▒▒?▒▒▒L▒▒=▒X▒F▒\.U▒▒Yy▒▒s▒4▒▒▒|_eҌ▒▒`▒I)&뒤▒x▒=@▒▒▒▒▒▒▒▒/~▒▒▒gNOsb|▒▒
+@N▒C▒▒e9`▒H▒Ip ni▒o:t▒v▒▒▒uRJ▒▒*▒▒▒▒▒$I▒▒E▒▒▒▒駟ƹs▒▒▒▒▒T
+▒*▒▒4l▒▒▒q▒▒▒+▒▒▒▒▒X▒iY▒'▒▒▒    -▒7{▒
+▒▒/▒(▒▒{1|▒▒▒pPW▒8V▒▒▒▒▒ͩt▒R▒Lj&*▒
+                                G3▒▒▒TQ▒EvođA▒▒▒▒p!k▒5M-▒zg▒I▒e▒Mz▒▒o▒.]:r▒▒o▒▒==▒r▒▒▒▒оi▒~▒p▒▒g'▒▒▒DUF▒<
+▒|쫨▒
+     ▒ϓ▒j·넍▒d2طo:;;155e▒W?▒c▒v|▒/▒▒▒:Nw▒▒▒▒<▒!\▒-:▒▒\▒▒{▒;ޭ▒▒ ▒wT▒aM▒$%▒▒▒k֮=▒J▒
+▒▒▒
+   =▒▒>`R▒▒▒=W/▒▒▒▒G▒}X▒I▒▒▒▒:▒▒▒k=c]▒▒A▒▒h▒▒W▒▒▒▒
+9▒ge▒▒▒▒,▒▒C2▒▒▒▒▒▒~▒▒Q▒8▒9r%▒▒▒▒Ts▒▒▒▒\▒▒▒gD▒▒J▒p!▒▒<xpR▒▒8J▒▒▒e^▒M▒ "▒Ų▒]ljj®▒;▒▒/▒ܹs8s▒
+;v▒▒▒S▒J▒▒TeP,▒D▒x▒(▒▒▒k▒ֹ▒o▒q8▒W7▒vu▒▒O▒▒Bn▒Ν▒,۸q▒      lLJ▒▒▒▒e▒▒▒▒▒▒▒[;|▒Ѷ▒Q▒߭I▒▒▒'n[▒▒%t▒\
+"▒▒6mڄ▒▒6455▒▒7▒▒▒k▒P,▒H$▒▒▒`E▒▒ߩ▒▒▒/▒▒▒,▒▒▒-▒^▒▒p▒▒x▒▒▒▒v▒▒Ϝ▒▒q▒▒▒+
+
+;▒▒~`"L▒▒k▒▒tNL▒▒▒^▒▒▒▒_0▒.A▒▒s▒
+0I▒▒▒▒▒ﳒ[w
+'*~^▒▒▒t▒2▒▒▒F▒>▒▒W▒R▒R▒▒▒▒5▒hلtV▒▒O▒{▒*▒▒▒▒_▒7▒▒?@▒▒6▒*▒▒:j▒~4E▒▒▒g)▒]▒▒▒1s▒▒N▒▒<TUUa▒▒▒▒▒▒▒]A▒_▒▒t▒|?4▒▒▒Hg2▒▒▒f▒▒G▒
+                                                                                                                      ▒1▒/v▒ș▒▒[f▒▒ֺ▒▒ٳ▒6mڴ▒▒a▒▒▒▒▒p▒▒▒▒▒l▒▒▒▒3g▒T۩▒▒▒M
+UI▒-";▒I▒
+:(!a'▒u!ذ▒▒▒▒▒▒M▒▒)\▒▒b▒▒)&▒a▒▒▒,▒`$l▒▒\qr      D.k?▒u0▒C▒▒▒/▒▒)ZV▒@▒▒▒L\▒▒▒e-▒▒▒▒q▒▒▒s
+▒.Y▒▒L&▒▒ڊ▒˨▒▒Cgg'&'▒▒|▒▒▒▒▒3▒Dy▒[▒▒▒G▒г▒▒g9
+Ь▒L▒▒[Ev▒v▒E▒"▒▒qg▒/▒▒=G▒▒Y▒▒▒▒FE▒▒▒▒▒V )@▒pk:▒j▒#;w▒R▒▒▒t▒
+                                                           4|▒▒ܸ▒s▒HO
+R▒▒i▒b벶Ѿ▒)S▒e>sKK*
+:\2
+▒¢▒0▒Rs▒}T▒=▒▒.▒"
+"▒$▒▒,▒▒v▒X▒n▒▒剮?X▒ئz▒dr▒▒}▒▒▒H▒t▒|0<▒▒X▒r%▒▒▒$n\▒▒▒p▒P@▒N"?▒C▒I@▒ \+&▒▒▒l1af▒▒i<▒쳘▒▒▒SO=▒▒'Orss3
+▒▒▒1▒
+&"▒▒z▒▒DL▒VAE▒▒�V▒▒,▒▒f▒B▒[▒▒*▒O▒▒▒▒D▒K▒|▒@c▒ ▒▒g▒▒
+\<v▒BT▒#75▒▒▒j@J▒▒-▒Z▒X,▒▒▒▒<▒ܞEj3▒▒▒▒▒▒▒P▒▒_x▒▒:▒▒▒▒▒▒▒Luu▒▒▒▒wH'c[dŭ@N▒KZ銹▒YVw<S▒▒xn▒▒▒3▒<8K7Кm O    Y▒ӟ▒i▒▒▒)▒d▒▒▒$<▒c▒▒▒▒▒▒▒▒▒x▒▒▒st▒▒
+▒u\▒z▒▒ږM▒R▒~▒▒M▒,▒▒▒H(▒i▒▒8B▒'b▒ئ7▒!▒~N"~N▒▒▒▒▒▒L▒*▒;  P▒▒▒▒▒▒(▒▒5▒&▒▒Q)j▒V▒/G]▒▒C▒▒y&▒~!▒8▒▒7+^3U▒u]▒ʕ+k▒z▒
+W▒m▒▒▒U▒▒▒h5▒P,▒_▒▒▒֖▒?▒▒H▒,▒
+             ▒▒/N▒U.VA|▒Ոz▒'▒q*3▒:p,k|  s▒▒3▒▒~4?▒<▒{▒a▒L▒H[
+▒G▒▒D▒▒m▒a▒Bh▒X▒-▒ ▒V▒▒a▒D▒HDZ▒BJIfDd▒ZkID2m▒▒e"▒▒^▒r▒ȩS▒▒▒▒E▒▒s▒▒g▒▒~q▒s▒▒ln[▒▒l.▒S▒▒▒M$-Yn▒#▒H,51▒V QCP▒▒▒▒ZW<r▒M3▒B▒▒▒▒u▒▒▒YyH▒▒▒▒▒{>1▒▒▒"0▒H0~,▒▒▒Մu▒HmV▒▒▒'▒;▒>kY▒ERZ$▒▒J▒▒b▒f▒▒▒▒▒▒▒7▒7ֵ▒x▒▒-▒K▒S▒-N:ci▒▒t+fS!L
+@
+ ▒TMU▒▒▒{o9▒6▒E▒x▒_▒Iduܬ▒+B+▒@[HTW!▒▒qK▒x▒$O▒zb▒O▒T▒s▒o▒▒\▒Z▒*▒V▒U4RJLLL▒m▒▒
+                                                                            ▒4▒▒▒$K▒▒ұ▒▒▒▒._v▒Lc▒▒▒▒!   ▒▒8pK3▒▒▒▒w▒ǵO▒\CUJ▒R
+BG▒▒▒Q]5▒▒3$▒8▒
+▒?YxQ▒▒(▒▒f▒,▒▒▒[X▒d35*D5▒▒▒▒8▒▒▒8G▒mr▒▒▒d6▒X▒
+U▒▒▒                                          ^X▒c▒*▒B
+    ▒% !▒{E▒▒!▒5▒T▒-t6,_}h{▒▒k▒'▒▒▒▒▒ ;9▒▒▒\M▒n3▒▒S▒yjjj@D(
+A"▒(ٹ▒▒׭_▒▒▒▒▒▒▒Ū▒=zG▒▒>`▒▒5g▒ÃL▒▒▒▒砵▒߹▒▒G▒▒▒$▒6W▒▒▒5▒
+V▒▒▒▒▒▒g▒F▒▒▒VQ▒        E▒Z     f
+                                 ȧ▒B▒^|▒▒ai▒!▒
+                                              l)▒y▒
+p▒ RPn▒3D*Ø▒ܶy▒▒▒q▒▒ʙ▒ŝ▒▒|▒▒▒{▒#_▒▒;▒▒▒▒:!!▒0▒)Fk▒▒▒jx▒▒▒▒▒Z7\▒~m▒K_▒rڲ▒i▒▒b▒`▒▒b▒▒▒y▒▒mY▒▒▒▒s▒ι▒▒p▒▒j@Y▒▒▒▒}$▒MPSe ▒hՓ▒▒
+                                                                                                                        h▒▒9>▒Y▒~▒▒`▒5▒▒tm2Q▒H%=Zq▒▒▒EJ:▒▒▒
+▒:%▒IA▒(▒▒▒▒U▒▒Nվ▒e▒▒W▒▒▒▒▒V▒▒▒\ۿ▒▒h[v3U▒▒O=▒▒▒▒▒#▒?2:▒▒▒▒▒]%<▒▒
+۶▒▒▒R
+(▒▒C▒7g|lb▒▒▒D▒▒▒▒"Ɇf▒▒#▒J▒▒]▒▒֎eC▒▒Ҥ▒▒\nj▒mۖ▒)0j
+K▒▒▒GWw▒▒▒4z▒▒▒E▒M▒▒▒▒▒▒▒'mJC2>▒▒!E▒ev4▒֮▒▒s[▒▒▒zo▒y▒}▒p▒▒Q@OO:▒t▒pi▒[▒o▒▒e▒SIf▒▒Z;▒m▒▒▒eAJ▒▒û
+d▒▒N%i▒P[6!▒eG▒▒▒▒▒▒(p                                                                        ▒▒▒▒▒K˖-▒▒▒▒|▒᳀L▒▒▒▒r▒زe▒W▒▒ubhtHh,▒▒
+HA▒a▒▒Ox▒▒'֬z▒x▒▒D▒▒kZ▒▒▒'d▒-m▒}▒/▒2▒˒L
+▒Cȍ▒▒k▒O▒▒▒▒▒▒▒▒XVM@▒▒q$▒$▒▒&B▒u.▒jßS$▒$Tг▒▒▒W▒+WzOw.▒`▒o▒▒,Y▒v6▒ׂ▒▒ě▒o▒▒▒▒u▒▒.t_▒▒▒:~▒"▒(▒1▒▒▒8w▒▒B۲e▒Vv▒▒l▒▒Jg▒▒|▒▒-▒Td▒J▒Tߪի▒▒R▒▒͛7▒▒5▒3F0D▒▒޺W▒▒▒▒▒▒▒yS▒▒W▒jk▒▒▒ֺ%▒▒▒-)%ٶMZkH)!▒▒▒Nww_▒▒▒ӳ▒▒▒`▒8▒`▒▒▒ׂ▒▒▒▒▒▒▒?x▒▒cUU▒_▒|*▒*J)Y)▒▒▒
+                                                                                       ▒"|?p▒n▒ҿ{▒▒▒ ▒NMO▒4p(▒▒r.▒▒▒W▒rж▒▒cǎ-▒؍▒p7▒`
+▒ʕ▒▒▒X▒:▒▒5k▒+▒▒▒W▒פ▒߸▒?▒۱▒▒؅▒S?▒7▒▒|▒▒▒▒▒y▒▒▒j▒▒.m۾▒▒▒t6](▒Z4#▒DBZ▒▒▒▒z▒▒▒▒▒X,▒▒▒▒▒▒▒▒P▒▒P?▒▒▒▒e▒Ɇ▒▒Ѧ ▒Z▒▒▒d? J$▒▒▒ [▒E▒R"
+                                                                                                                          "3Q ▒j߻▒Ȳ▒7▒.▒\>▒▒T▒▒v▒▒}▒▒▒▒▒▒Ƿo▒▒t▒?/▒▒▒+|?▒2fxd▒/\Ԟ痶l▒:ܶ|y▒▒+W▒▒7QU"▒pL<▒▒▒ǅ▒Ço_1▒ӏ▒0▒
+                                                                                                                                                                                                                   ▒▒▒}{▒▒▒▒5z▒}U/▒}▒Y▒\▒<R▒▒▒s▒▒▒L▒$▒▒9R▒e▒▒▒▒▒▒▒▒`@c}mi▒ꕇ[ZZ▒▒▒ׇ▒▒▒▒▒:▒yl▒~▒▒▒!D▒▒~▒▒~▒k_z▒h▒▒▒▒W▒▒ls___▒▒▒▒▒@
+▒▒a
+▒▒6▒ĺ▒▒▒Tc▒D▒X▒▒▒4]h▒▒m8        ▒▒AL
+R▒@B@BK %D▒▒▒|▒▒▒▒▒▒]▒2▒▒▒aY▒.NMe▒▒▒L▒▒ς▒?▒Ԏ=44▒R▒▒▒ ▒
+▒x▒▒▒▒▒lZ▒▒C▒XR▒L▒▒▒,▒▒v@▒:l▒▒@▒▒'▒▒`+▒
+)▒▒▒▒▒▒@▒3▒>sfњ▒:▒{▒▒▒▒
+                       /▒𫶶▒▒▒▒▒▒▒X▒▒▒▒W▒▒c▒`▒g▒▒▒▒~▒#;▒n▒▒▒E;`▒+>▒Di▒O▒
+▒▒▒▒▒▒Hl-T▒▒▒h ▒
+▒▒5▒▒@O▒▒Fx㣻J▒--▒ũ)▒▒el▒K<U▒$)!▒▒RB[,▒VzrE"▒▒}▒▒7▒▒▒▒
+===8v▒r▒\▒y^▒▒ٳAgg'▒▒▒▒
+w▒▒▒1▒▒▒ ?2▒▒6ns▒▒▒▒▒▒▒Ʀ'V'2▒Z%▒▒AJ▒▒▒▒I▒▒▒SA0▒*▒z▒띷▒▒▒/▒▒▒m▒'p▒▒)#▒▒▒#▒▒<▒▒▒d_?/Y▒,▒j▒▒▒N▒0▒eZXUJ(▒  Y▒8R);_▒▒▒▒▒+▒{Μ
+▒=
+▒▒a
++▒<▒|▒~▒?▒t▒▒K▒▒▒*eߑAv<▒Nj      ▒▒▒$▒8/7▒▒▒▒VWSɇ▒▒▒`0,
+#▒▒=▒{▒▒▒▒▒(▒ot▒knz%    ▒P"▒▒▒▒▒▒
+                                 ▒@▒͖▒\U▒)▒▒
+▒{▒▒▒▒Wkt▒ئ▒▒▒^S▒8%▒▒-▒)▒@Z▒I$J▒XM▒▒U▒▒▒▒▒`▒`▒`▒
+▒▒�▒}5o▒▒▒vCm▒7h▒DJ{%bfxE ▒▒2▒m[L▒▒     #▒▒▒#▒▒'d▒▒
+▒▒▒#▒▒R▒Ѭ%▒P
+▒d▒`▒`▒`X▒O~▒
+             =݃▒׬y▒▒▒▒R▒▒▒j▒vSR▒
+▒▒E
+c▒֯▒▒▒▒}▒▒M▒▒t▒▒▒.y▒-cZ`0|0▒i0▒▒zo"74lX▒j|▒ʎ▒▒▒Rº>x▒▒p▒▒K▒P▒`▒`▒`▒O▒▒▒▒xo_▒q▒G▒▒Hd2#7/\▒9▒▒/▒`0▒▒`
+▒▒▒Ԕw▒▒▒▒▒i▒
+,▒▒2
+▒Z▒`0
+▒g#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0▒#▒▒▒`0̃▒L▒▒
+▒▒IEND▒B`▒
+==> /home/yudhas/public_html/assets/images/blog-4.jpg <==
+▒▒*▒▒▒.g▒▒▒L.▒}▒a▒▒bq9▒pް▒\-/▒(▒E▒▒▒Y2▒0PԨ▒▒K▒1▒U▒▒̰Ou▒▒▒EJ_4▒▒(▒3▒}▒▒V▒▒▒▒\▒[▒▒`▒▒▒C▒h▒i˸▒▒▒▒'▒4▒▒p
+▒▒▒i▒▒▒LnP▒"9j▒]˻CoD*▒▒I1▒▒▒▒V▒
+▒▒RڍC▒3V▒oR▒Am▒/,▒5▒▒4▒▒
+                        ▒▒c▒k>s▒▒▒▒▒qE▒▒|▒:j4▒N▒▒q
+Y-O▒$)[▒y▒p▒a▒▒b▒▒▒▒.Q▒▒▒▒٠▒:▒▒0]Sv{▒▒▒▒ia▒▒r     ▒     q▒▒c/▒▒|UG▒S▒e▒▒Y▒8|`▒<.=>▒▒0▒nVD▒E▒b▒▒"x▒▒▒▒z/dG▒▒z▒▒9▒|/+▒,U[▒+▒g(b▒▒U▒▒▒B)][>5
+v▒▒▒▒*▒▒K▒▒j,@▒▒▒=▒y▒▒^▒`▒▒z▒F▒R▒&j▒▒▒▒{▒▒▒^ c+▒
+                                            +7▒B▒H▒u▒l▒▒▒Q▒▒Z▒ι▒▒▒▒▒\▒mA▒▒W▒_▒▒J▒▒i~YKEvyf▒▒▒_u ▒`▒▒▒1▒▒▒9k▒c▒^F▒▒n0|ި▒▒▒\C@ݟ▒#▒lf▒▒>6O▒▒ǔ▒▒▒▒▒?▒▒▒|▒gh▒a▒?Y?▒u▒?▒z▒{▒▒▒▒▒Ϳ癫▒▒3w▒?▒▒▒▒▒▒▒▒~▒▒▒g▒~%▒I▒)▒)▒Y▒▒▒▒~▒▒▒▒_▒▒▒▒~▒k▒~▒▒i▒<▒▒▒0! 10A"23QaBq▒#R▒▒▒▒?▒^▒▒▒#5gp▒K▒n▒I▒▒▒!▒^▒=:▒▒wv▒%▒ˁG▒Q▒▒J▒l▒*▒▒|▒Z_▒m▒tF▒▒;ȶ/6▒▒y▒▒▒(E▒,▒▒C▒▒|▒▒_&▒▒#&▒B_tYzB▒H▒▒▒؆e▒▒$▒$ppR▒b/▒▒Rdzz▒G▒(▒/▒B▒ZrHsl▒/d`|V▒b▒▒bEj>▒\▒Nh▒g{▒$h▒▒QW[B▒▒^▒$▒▒ͱ▒B▒~o˽V(▒▒;▒▒▒▒/▒▒j▒{KI1ā'Cc▒pcD▒,M▒▒▒?
+▒2/▒▒▒▒▒Ũ▒y`▒▒▒ܨt▒jS▒;P▒▒▒8▒                                                             ▒:LZ▒▒▒▒#!▒▒▒e▒▒▒C▒▒a▒J▒▒!O▒e%.▒J▒qnV▒S▒▒r▒+V_▒▒"C▒,o▒T▒                                                                          ▒Ɛ▒▒Y▒R▒kF9▒▒E(▒O▒"▒▒)ZH▒▒▒r▒#ò.▒▒=▒▒▒▒▒Ce▒w▒▒▒^Ǔ▒(▒QZ▒.G▒▒(▒%▒▒'qe▒▒1▒▒'eiIˑ>▒2▒▒e▒Ϲ▒i؄▒t▒n▒▒▒y"▒#▒&%e=▒▒▒
+                                                         ▒:▒▒b▒HEi▒▒
+                                                                    ▒▒)J&<5;.▒▒1▒$▒Bt+d▒H▒▒*▒ɧ%▒
+▒dX▒▒▒!42▒v▒&v▒,'▒8▒▒▒▒^▒▒6v▒ixRՖ6^▒▒"▒4"▒(м▒▒▒z▒Z▒▒▒D▒oD];N▒DQ(qgk▒
+mؠv▒▒▒1▒▒▒BE▒Glo▒
+▒٪▒▒▒▒▒/:KQ▒   j▒▒E▒▒tZ,▒▒n▒-#▒~▒B▒▒▒KVYW▒▒%z#Λ>▒N▒▒_▒▒!q▒?6/z▒▒.▒▒▒▒▒h▒▒J;▒d▒ȉ▒▒ޔl\n▒▒^▒▒G֘▒▒W▒B^)▒T9▒e▒P▒
+▒▒#▒▒▒▒ue      ▒,▒▒▒;▒▒%▒▒D<▒2▒Z=$P▒Z▒▒▒/▒▒>▒A▒lʇ▒▒▒▒▒y▒▒LZo▒$K▒▒!|-&FB+▒▒M$w▒▒U▒8▒݉▒W▒▒7B^i#b▒▒▒BՉ▒▒e▒▒-^ؓ▒My▒t▒49Q▒#▒lD|P▒V▒?>▒6ō▒B▒▒▒E        ▒!
+                                                                                                                                                  ▒▒▒^\▒▒▒CBD|P▒QD=     ▒.<▒NHs▒▒▒▒E▒▒'ǂ8$^▒▒&P▒▒▒▒/▒▒P▒▒▒A▒%ϕ  ▒$Jj+▒e▒B▒▒▒Tr-=%▒ݍ▒▒-p^▒GW▒▒▒cb▒▒x▒d|▒▒▒/"▒V▒;▒C#▒b▒K2▒<▒▒▒/(▒▒▒▒D܅▒▒KƊ(▒▒▒
+                                               2▒▒▒^▒▒[▒eQ.D▒ĵeꅵ▒▒▒yT~ǝ▒▒G
+                                                                           ▒▒GGb▒_▒▒I1▒#▒▒~k㎢W▒ǥ▒-Q[U▒O,a▒O▒s▒▒9▒▒`Q▒(▒▒YtX▒▒▒'▒,▒-!▒▒YeYBZ▒S▒Q▒I▒▒▒IY8м▒▒▒▒▒▒d▒▒*▒2▒nn▒▒`▒▒lÉG▒X▒▒▒>ƭj'▒▒r▒zZ▒▒▒▒ד▒B▒j▒"#▒▒▒▒▒▒▒7HS29H}<▒3O"▒^JGqgx▒▒▒Z▒▒H{▒▒▒=▒▒▒k�▒d2#
+▒▒e▒vVؗ▒▒#▒▒▒▒▒▒▒D▒-P▒l▒,▒<▒#N▒D▒▒z|B▒LoI▒▒^▒Zz▒//D]▒▒▒▒DW#▒▒!▒Y▒
+▒▒wr.D▒bv-Gޓ▒Bv4/GM'▒▒ZJ▒І▒▒H▒==&'▒▒▒v-V▒▒▒▒▒j▒E▒▒z▒▒P▒^▒▒ՋHB▒QBC▒:▒▒▒Ԣ!▒▒▒
+M▒▒Q▒h▒t▒▒▒▒R▒▒~▒e▒!▒▒H▒▒▒▒▒Gm▒▒^(▒▒E▒cl▒▒G▒V-▒ixv▒GK▒b▒▒Ǌl▒▒▒▒▒>zH▒▒▒:▒▒ohz^
+                                                                             Є=GM▒▒/4$V▒▒       e▒d▒"▒▒▒▒▒▒P▒▒LB*▒▒lZz^▒▒"▒▒▒H^v-▒
+▒▒B▒▒▒6ި\▒▒&▒▒g▒[▒tH朣▒Η7▒T}▒[▒^                                                                                                   ,HD▒▒!&-▒▒(▒Ć▒▒P▒#▒▒ce▒▒=▒6▒▒▒ixw▒▒K▒2▒b▒d▒L▒▒{^▒G�▒c▒▒▒▒▒▒8C\mj▒▒▒▒"▒q▒D?d~▒h▒ʵL▒1▒N."n▒▒=▒.</▒▒
+                               ▒        ;▒▒;/tQCh▒e▒x=P▒▒▒▒▒▒2▒▒!DHc▒ZH▒▒▒9'▒▒▒▒c▒▒BI▒▒▒fX▒d;▒▒▒0▒M▒▒/^Oq▒O▒▒P▒EhJ▒}▒nQ▒;"▒
+▒▒▒ ▒W▒>▒▒<%<▒ȓ▒KM▒_▒▒▒Dߤ▒▒qvt▒▒fN▒▒I▒▒:UI▒ơ(▒i▒T▒▒p▒▒▒G3▒▒▒z▒΢▒t▒z▒▒/▒▒"-▒&"2ܕ▒*▒▒/5▒$▒|▒▒E    ▒▒ׇ߅mjY(y▒Nq▒▒3▒ʚ▒<▒▒ ▒▒꺆▒▒▒G"▒9▒,▒|fW▒P▒▒J▒▒'  ~O▒S_GG▒▒E▒/cU▒ՉP▒"-▒ĸ▒Yb▒^Hc▒$H^~$]h▒▒▒▒E▒U▒▒▒˴▒!ى+!▒$1c▒8▒fÎs▒b▒H▒▒
+▒▒"vt▒▒,/▒j▒$GjOm▒$V▒▒B%▒\▒P▒C▒~▒&▒c▒䌝Z▒▒'R▒*f
+\▒▒?▒+▒0▒Ɠ#▒▒س▒e}Ҵb▒▒m6Fk,Z#
+▒i▒▒_▒▒)w.▒q▒ep▒▒"▒V*E▒e▒▒▒i▒ ▒h▒▒K▒;▒▒=N&?$▒▒C▒Hy▒ےK▒d▒cO▒▒|r䔛hɁM▒a▒▒+▒<▒њ▒▒~K▒▒R~▒▒▒l▒%F,▒▒▒E▒v6ĩ▒▒MFO▒
+]+|▒GѴ▒3▒▒8M▒B▒▒▒V▒▒h▒▒Z▒Ɗ+Q▒m▒4▒{▒5Hij:▒k▒E▒"▒ǹlh▒▒ͮ
+▒d ▒}▒Y▒▒▒rq▒▒b▒m▒&▒▒▒_▒Ev▒▒N▒▒{▒&d▒~▒▒Q▒4▒
+s▒▒▒▒▒▒▒v'▒▒(▒|S▒▒9C]▒▒B▒ӢXSWt}▒▒▒(▒▒:<▒Ǘ▒▒=i-▒▒▒[▒$▒▒▒~T:B$▒▒P▒C▒E▒▒▒ٛ▒X▒▒F^▒$Տ▒#▒F2▒▒▒ѕ)C▒▒TΛ▒&o▒66▒▒U▒I▒▒<▒%^Ǒ(▒]▒▒▒▒O▒K▒▒▒▒J▒m▒0▒*f
+2▒▒suO▒`▒▒▒L▒▒Gн럊▒"▒▒▒q▒|r<▒▒oM-&▒▒▒▒AW▒▒▒w▒▒9▒▒▒▒▒
+                                                    ▒^▒c▒▒▒"▒▒}▒▒3z▒▒▒<▒əBR▒▒M▒▒Z▒#▒|▒▒*▒I8▒K▒'(▒▒
+1դݙz▒E▒>▒▒▒F▒t▒▒q▒5"▒ʈ▒p▒&▒▒N▒N/▒LJ,Ē▒i▒J▒▒▒W(▒▒}▒.*F>'F^81w5m|▒▒▒Q\▒R▒▒▒▒▒▒▒▒Ś(▒▒dU$G
+q▒▒$▒▒R▒▒▒▒n▒▒).$c▒▒rqf>FP▒i    x▒miW▒▒X▒*1'▒F▒uCv$▒
+VG      Q5h▒F\▒▒▒]L▒Χ▒i▒▒Ms▒Tr2Y+▒%]▒▒▒▒▒LqL▒j=▒+J▒▒SGK▒6▒ꢧ::yI▒▒<▒▒A▒֩▒▒l▒▒▒1I9p▒▒2▒▒d▒▒Hp▒v▒▒H▒$▒g▒R▒▒5%C▒▒"▒h▒▒&▒9▒D"▒
+5W3x▒DW\▒_:Z▒m▒ݤp▒▒JK▒O+▒߱D▒&CEP▒9'5C▒Yd▒
+▒P▒▒3▒옒▒ڒ&▒qo▒ ▒▒2▒▒tK3▒▒▒▒l▒J_▒8▒h▒Yf▒▒o▒~▒▒q▒▒ȒR▒D▒▒>W<▒k▒Gcr▒_ƒ▒XWm▒▒▒▒%ʑ▒j▒▒>▒ِNq;j▒▒&▒%▒<re▒▒▒yrI▒▒IN5-/▒਽-z,B▒)▒▒▒▒K4▒▒▒f<O▒$▒▒{▒▒1▒ٍ/fl▒▒ ▒▒3▒V▒▒W}▒▒L▒l▒IS'▒N▒I▒I▒▒u▒m▒▒K▒U▒▒▒7ة▒▒~U▒1▒▒P▒▒/d▒▒▒'▒I8▒K▒3}▒
+}▒RR▒Kq1cP.W▒>▒▒d0▒▒▒_c▒o▒&z▒e▒▒▒1t▒▒▒▒ƅԬO▒▒̧▒_"▒BC▒V▒▒H▒c▒a▒▒▒+▒G▒StF(▒_▒1▒V▒▒̑▒Q/LuTe▒▒O▒$▒N▒▒9C▒▒cm▒e▒\▒▒▒     $▒FN▒L▒▒'▒▒u?▒Q^Ě▒▒ytǇ▒▒bqn▒▒▒Lx▒▒D▒c▒▒▒"}▒▒%▒*▒▒r#Ѯ,▒UY▒
+                                                                                                                                                                         {yxG▒f▒▒▒▒S)▒▒F.▒▒\▒cQT▒▒5▒?.\ϏF>▒+▒
+▒▒▒▒MS▒▒2▒2q]▒)▒▒G+▒▒▒▒ѕB(j\▒T椎▒W▒▒▒▒e▒:D▒▒▒c▒D;▒#KC▒[t6▒▒^▒Ը%                                                                                                                                              ?▒▒▒E▒ȏ▒▒/]׷▒▒z\▒▒<▒▒▒▒F$!▒(▒5▒
+ct▒Y.▒▒!▒yB▒▒▒▒Ժ▒~yItn\ȇO▒▒`▒Q▒'#▒}▒UK?▒3▒▒}▒:▒Ï▒▒6▒b▒|▒▒▒c▒̿▒▒▒쇱z!▒▒oQ▒S3?▒/▒3▒D▒▒▒▒?▒▒▒▒=▒▒̿▒'▒_▒^▒▒9▒▒!▒b▒d▒z!▒▒?▒D▒▒z:r▒u^▒▒▒L▒▒{g]▒D`▒▒
+Z▒▒▒▒( !1A"02Q3a▒?▒▒"▒,y▒o▒▒#▒▒'o▒",▒i▒▒▒▒▒▒Mw.▒▒
+                                                 MG▒▒▒4.▒▒▒l▒▒x▒▒▒W▒l▒▒t;▒"82▒U▒9▒xD▒ƈ▒Y▒8▒▒▒BBB▒▒oD▒!A▒d ▒
++▒▒Ećdc▒F▒ʲ▒ȍ▒▒U▒▒]▒▒d▒EQ▒ӣ▒61▒▒%X▒▒▒▒6▒8cB\!▒舍u▒,U^▒▒!
+^Wd+▒r▒=Cy▒l~  6▒!<▒E▒▒ąxX▒▒▒6▒u▒+)<▒▒▒▒▒l▒▒:(▒▒a"▒e▒▒C▒▒▒K▒]z▒F▒Y"R▒I▒▒4!▒[Od▒▒D▒▒▒l▒+4/▒▒▒▒>bͪ▒▒▒U▒B}▒
+                                                                                                        fO▒▒3k+▒B▒BM_S▒▒O▒▒j▒▒▒茑▒12I▒▒▒▒~Dtٲ&▒▒▒V▒▒▒▒?IKk▒G▒}_▒▒&؛6▒x▒▒▒▒/▒▒x▒,nCv%g▒▒v1b▒▒▒b▒▒Mm3Sj4P▒▒▒▒8▒(ҙ▒▒▒%▒%▒H▒8▒▒f▒▒▒▒D▒B/▒ڄQEb#7p▒▒|▒K;F▒▒▒▒▒▒|▒▒▒▒p▒(▒▒?▒J>▒"nR▒R▒:!.▒$▒▒▒[▒▒V>▒Dh▒▒▒%4>▒ТW▒▒Xq"▒▒j▒u▒▒▒4'▒pػ6▒1▒i▒▒D▒B▒C▒▒▒▒"Bm▒f2▒ ▒CF▒'٩▒▒▒w▒▒▒4V▒(b▒\▒
+                                                                                                                         ▒▒$▒SD▒l▒QEe6▒12▒▒▒▒
+j▒̔Ǩ▒▒▒▒vw▒▒س}▒b▒E▒pՉ    м▒
+▒^▒4▒▒ı▒o                                                                                                                                                                                                                                   ▒▒▒Cu▒▒bx▒,Y▒▒▒▒▒▒$▒O)▒▒b▒=▒*▒v▒(▒}▒▒
+M▒▒▒]c▒vP▒▒▒$▒7▒▒▒▒_▒Icm▒4!▒4,EV$4$-6▒▒▒!▒▒▒d▒"▒▒▒O?xxXj▒▒▒w"▒) ▒▒8▒I▒
+Q:▒"▒▒FSdzD▒▒>
+▒$▒"4$*▒▒'▒▒▒▒BCb▒▒#▒!▒▒)▒Ѷ▒▒xm▒▒ĨJ͆▒W4▒▒▒▒dsY▒▒▒▒▒Б.k
+                                                     ▒▒▒>▒▒▒d0▒
+                                                               .▒▒▒▒
+<#▒▒▒▒(K1B▒h▒b-▒E"▒آUb▒,X▒?2▒!▒▒O&ؙd▒▒Н▒]▒ЋFņ▒#▒\▒l_▒eaa▒%X▒R艴K▒+2#▒▒Q▒HRhSbb▒t]▒▒2!▒E▒▒bXO▒,<^)▒X▒▒<lxe1.L▒YY▒(▒Bbi▒8▒tE46nC슡;̰▒
+▒▒%▒%▒▒▒Ċ▒#r7"▒▒q▒▒и1tz.▒▒ٵ▒▒▒▒▒"BU▒!N▒vWyb▒▒▒(▒▒       ▒▒▒v.▒*▒,▒$Ƅ▒F▒F▒5▒}▒1▒&ҝQ▒▒-
+▒^"▒▒*▒X▒▒▒'▒ѧ&▒7       e                                                        ▒Ѹ▒U▒q\vؒF▒▒,m▒V"▒d▒▒▒2▒x▒▒▒▒▒2#▒▒#CL▒ER+d▒U▒4A▒R▒▒▒$▒K▒Q▒▒▒▒^+n
+     ▒,}▒{▒▒▒E▒=▒▒,▒Q▒▒▒▒▒.▒▒v▒▒.R汻    ذ▒▒Ց▒%▒ȱ▒H▒7▒x▒▒▒▒o▒tn,▒▒▒E▒s#o▒!▒,▒N▒▒J▒
+                                 C|▒▒K▒)▒▒;%X▒Бt5h▒E▒h▒T8▒$▒d{▒▒"ǈ▒▒▒,▒F▒<E▒▒!▒!2▒)▒▒F▒▒▒▒▒▒▒▒}▒B▒\▒|%Rb▒▒b▒▒'▒r▒#!aex▒R)
+                                                                                                                         ▒▒_xm▒C\Ԅ▒'▒\
+▒IaD▒/P▒▒▒▒▒▒▒DVn▒*XyHQ▒x▒▒X▒ae2▒,▒U▒E▒▒}ň^▒▒]1▒U
+f▒!▒▒▒X▒,▒
+S,▒▒▒▒▒b(▒ɈYT6G,R$1▒ef=▒VdD▒▒▒▒gg▒▒</
+▒▒袳Y▒F▒▒65▒▒f▒2%f▒#▒▒▒H▒▒▒b▒D▒▒20▒▒RMa~▒▒▒P▒▒▒:c▒▒!
+Xo▒▒c▒▒▒^▒b▒▒▒▒▒▒;+-▒▒Ϻ▒~▒$!sXSi
+W▒X▒▒*,l▒XІ▒<"▒*▒=,#▒I▒2▒|<▒*▒▒!▒Vv▒(▒\▒tP↱▒؛;▒(
+<▒X▒▒v1▒J▒Ѕ▒i▒
+              ▒▒]▒W▒▒▒\▒.U▒nDX▒v"H▒▒▒▒\▒(▒:/▒▒ZE▒E▒E_d▒▒.▒▒ǋ▒e▒▒݊▒d]▒▒P▒▒<5f▒,/0▒
+}▒Ti▒Y&▒*_F▒▒U▒_▒o?Ee▒▒                                                         ▒<▒}▒▒▒b(▒%▒▒▒
+4]1;-▒D▒b▒▒a▒▒▒▒qC<▒E
+                     ▒
+▒▒qv]▒(▒ǱN▒▒▒▒b▒▒2:▒▒j▒Nztj▒A▒▒▒[6▒Т▒i▒_▒▒▒_▒▒D\▒M峲(H▒▒▒▒▒J▒▒▒'-▒5▒`▒5uwB▒)٤▒/MX▒ᥤ▒f▒▒qW▒▒▒▒▒▒▒%dcd[k▒eeXN▒44&)▒▒V,▒▒x▒X▒HK)▒vt▒*V.▒▒▒&▒|m▒▒▒�5▒ԍ▒AMzk▒iG▒B▒▒▒▒D▒▒f▒▒▒▒▒}▒▒=D▒▒▒g▒N▒▒2▒▒
+▒?
+  /▒▒TmE%▒▒▒Eq▒[bL▒^lQ▒IQ%H▒▒E▒▒▒=$▒▒F▒
+7WB▒▒L▒▒iʘ▒▒*bՊ▒~▒▒v#▒▒[▒▒}2K
+▒▒▒GIiƉ▒▒&▒𔝒▒/_U▒▒
+▒a▒▒&K▒H▒+X▒.▒▒EF(қ▒▒l▒?MX6▒V▒Α▒▒D▒+▒▒K)▒hT▒-(▒]▒MJ▒Iob▒▒L▒▒ki▒
+▒Lo▒bl▒ef▒▒/▒▒i.▒I▒▒?&,([6▒BU▒Q"▒▒n▒▒E▒Yw▒RU"-E▒5h▒&▒▒]
+4▒▒=L▒▒▒ۉ▒▒uRT9m▒i▒▒tFmnЕ▒I▒)▒)▒▒▒D▒$=▒▒▒w▒▒Rf▒r▒h▒▒M▒▒.^▒5▒▒*j▒▒[iɛ▒i▒Y'z▒▒▒▒!▒▒I$"▒u▒▒,▒▒▒Hˣ[M▒|MZ▒▒▒4▒▒▒#▒▒V▒▒h▒%▒1sxGЭ"▒▒M▒▒$Ѹm▒▒▒a▒▒,s=6E▒ȋ▒▒
+                                                                 +▒▒▒XHb▒,▒u▒9Q
+Qͱ▒▒cc;▒N▒'d▒M▒GUGѸ▒▒J▒▒▒▒▒▒D▒"▒▒D▒▒▒2▒WB▒▒▒▒▒
+▒▒▒s{▒~Q>&▒▒5▒"▒▒ǨBf▒▒▒m▒▒?▒▒▒y|l▒▒'Ch▒5hCe▒h▒▒nD▒▒,▒▒
+B,▒▒▒U▒▒6▒-D▒▒▒ Q▒=읤A▒+▒▒߄/y▒$t▒▒c▒5~
+▒▒좆▒▒-▒▒EtU▒▒[lZtK▒▒If▒6▒)▒D׈▒▒▒▒#GE]#b▒▒|▒F.▒▒
+                        ▒2>bڬ▒▒▒UWEY▒
++▒▒F▒▒ƛJ}▒▒B▒▒▒▒߄▒▒▒FR▒▒mlq▒B2▒▒f▒▒l▒▒▒▒jP▒▒▒▒▒▒F1▒▒W^R▒▒)Ȏ▒▒l▒▒O▒Zp▒s'▒a▒j▒J]Ж▒5▒?▒I▒}▒"1"▒▒▒.ʡ
+Wc▒E▒▒▒"▒▒▒[6▒4.Ŋ苾▒▒-LA▒▒▒▒▒▒▒~=▒j(▒&䄒N▒ɸ▒D▒lMWd▒▒#$Fm▒▒▒v9ExJm▒'2?▒)7.▒▒-Go▒G▒Eul▒▒Pw3_^)▒   ▒7▒
+                           ▒▒E▒Tl▒▒▒H;{HK▒n▒▒▒jD▒/▒▒G▒4ѧ▒▒v=▒▒▒v=e▒=    ▒~0}vGN1[▒K▒▒+-▒EJb▒Їr▒J▒▒d▒▒M▒▒▒=X9/▒▒7'▒؇▒▒HR겅▒▒?dIxO▒F▒▒X▒K
+                                                                                                                                       ▒?0▒ļ C0▒~▒b▒$"~"~▒▒f▒▒▒X▒▒h▒▒▒O▒▒/X▒B▒▒|_▒▒f▒▒▒Ƈ▒▒▒▒#▒▒▒▒H▒▒▒▒▒▒
+                                                                                                                                                                                                       X▒▒
+==> /home/yudhas/public_html/assets/images/blog-6.jpg <==
+駎▒$'▒#\▒▒▒▒▒qA▒"ϙ8▒▒▒▒▒~▒▒▒▒▒▒▒fuG▒▒G<▒▒▒}▒▒b▒▒▒8▒     ▒FC`▒l}▒▒▒P▒▒e▒▒E
+▒▒f`|▒7▒▒8▒▒▒4A▒bD▒▒W▒▒\▒▒q6
+                            G▒T▒(▒6▒F▒▒▒Q▒9▒▒ZYM▒j▒▒▒▒pC▒▒▒▒▒▒▒▒▒▒▒*▒N▒▒S▒`▒-׊iۛ;X▒▒
+                                                                                   Ae▒▒▒Jz▒▒XeR▒▒ц      ▒7U▒▒y▒▒ɯ▒\▒▒▒lM▒զO▒LdG▒EV▒Xտ▒▒▒        &▒u▒(▒▒tQ▒▒EP0d▒(ᓑ▒▒▒▒&▒1▒▒
+V▒X▒▒gضɰ▒▒▒'rfH|▒▒v▒    ▒▒Fh"▒▒@J(
+▒▒▒▒▒b(▒U▒▒▒▒a▒w▒?aԨ▒1oXm▒▒E▒▒1▒Y|▒3h▒ ▒▒߹▒6a▒▒▒▒▒Q▒<!U▒▒▒1▒▒▒r6▒▒▒▒R▒%▒Qte▒FiLt▒"!▒▒▒~~▒▒*F▒Hꑠ▒fc`▒rq&g▒I▒*h▒ɠg▒j̄h▒a▒dL▒(▒?▒ V▒2▒ͿC▒sJ^▒ RE%%▒▒d}A▒▒▒W▒pYf<▒]▒v▒a2▒▒e_/▒▒i'▒nv▒▒▒\EE▒I▒I▒▒m▒▒&▒Qu;r ▒A▒a▒▒-S^`.▒▒▒5▒Q▒▒�▒*▒Ur4嵂▒▒▒▒S
+▒▒3/l▒▒▒<v▒x▒▒▒q▒▒▒▒0IH▒▒ޕ▒9E`Ų▒<▒▒,▒▒▒GVSȌ\}▒▒)▒▒▒▒e▒]▒▒▒2▒xgA,▒▒;▒▒ǄpҜ▒MO$~▒▒.▒,▒5lG&▒▒▒I▒f7fmI:▒ ▒▒Q▒UP▒a▒▒R▒▒%▒Qf_ȃ▒▒g▒β▒▒e▒▒▒▒㊚▒▒y▒WRS▒▒▒ $k!▒▒▒'▒Z▒▒Q▒ٛ▒a▒▒8▒▒▒\yE<▒D▒L▒d[▒▒a2▒QՁ.SS▒q▒y▒I▒▒C▒<▒L▒▒▒▒ۂ▒▒▒Nv▒▒▒▒̽▒▒▒nd▒▒▒S▒$▒▒x▒F▒▒▒▒▒▒)▒▒a▒▒▒▒I6
+`▒K'a▒▒▒_{▒PuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPuTTYPVŇ▒▒.▒▒W▒T▒T▒▒▒▒N"▒'j▒:▒▒▒▒▒e3A`▒mF▒L▒&U▒(I▒W▒C▒Pt29▒▒@b▒X▒n▒6▒▒ƕ1p320!▒D▒7▒ɪ_ɳ:_▒▒t▒g]▒▒K▒'y2▒▒▒5▒▒▒4u▒E▒b▒s▒▒q{▒c▒E▒z!͖15▒▒M▒▒.2R#▒▒▒▒L▒;▒]▒9j6G▒X▒▒q<▒la▒▒▒5▒▒d▒y▒▒▒Hܛ&ˇ▒l▒▒,▒]
+▒▒l▒0▒T▒IA1u▒nl▒V▒▒]O0F-+▒▒▒▒
+                             <g٩▒▒▒▒▒Ե5▒70▒㗎▒2▒zZ▒%▒y20▒▒t#T▒_▒foz▒S▒yS▒▒7k▒▒&G▒5▒▒▒A▒?▒S▒{▒Xл▒
+▒|qG▒IM$~Q5Z▒▒▒▒▒▒l▒(3▒h▒R>▒▒▒(▒▒$▒$2D▒j▒▒Q▒o▒▒ ▒▒▒▒▒U▒▒▒▒▒▒▒T▒e▒▒▒▒▒▒$▒▒▒\OX▒`▒(▒▒▒
+]▒2▒▒▒▒ ▒m▒F▒▒▒ɊA
+▒2▒{▒ޥR2▒▒=i#A▒؂▒▒*idE ▒#▒ q/▒YM▒▒J▒e4g▒)GT?▒▒`▒▒▒▒▒}▒>▒m▒_▒UF`▒▒<▒▒U▒Pt8▒'9z$▒▒8R▒▒▒▒,▒'▒K<▒▒y▒֑▒;
+▒▒▒c▒▒aa▒▒▒sg&▒▒G/▒p▒:▒y▒l>"ȅN/▒▒▒▒n▒▒▒▒▒▒▒▒N▒▒O▒
+▒Y▒▒▒9▒8▒D▒▒▒▒▒OᅅA`▒▒l▒▒▒,▒
+ ▒[▒AO▒▒5▒▒▒Q▒)
+▒<▒▒1▒<sI▒5▒▒▒G▒H▒r▒(3:O▒▒N▒▒H▒▒&▒a▒▒Z,▒▒7▒ǣ▒$M▒▒$i▒VO▒
+pl[▒▒jp▒▒▒C8▒ې▒@▒I▒▒ʉ▒r^kn▒▒@▒
+▒z▒▒                          P>▒▒XI▒R▒▒3▒▒I]▒n▒▒y▒▒▒T▒▒k*D▒▒▒z▒▒▒▒▒O&▒▒▒۟▒▒2ViD▒7▒▒.y▒Kc▒i▒c▒t▒o▒ُH▒▒▒3▒Mp▒\▒▒Rި▒▒▒▒▒▒I
+G3▒▒▒▒doT▒i3▒X▒6j▒▒H▒▒;ݶ$▒*▒̲▒-A)⬥O`▒*▒b*▒xd▒▒ee=G▒y%▒aT_4▒▒7▒8▒΅>i
+▒▒ԅ(%▒٬4:)▒▒`▒▒<RH▒ݷf▒▒▒FH▒k▒}
+▒▒▒▒ʳi  ▒&▒▒z▒v=▒+▒k▒?eB▒0▒vr\▒O#▒`Ո▒cMY⦨▒▒▒Q▒▒᚞▒º▒▒E?▒}▒:▒▒▒\▒▒▒>▒e▒D▒:▒4▒▒ˌt▒▒
+▒Σ▒i▒▒`▒▒▒$▒▒4▒▒4▒▒▒A▒▒SώG▒▒z▒▒▒\▒1▒▒▒:z▒9▒v;▒▒F$▒9▒▒▒▒-6▒▒D▒X;▒f▒CL▒Dh}▒▒8p/▒▒▒▒!a▒▒▒\%ww▒e▒,▒sn᲍:▒0AR$RGh▒/&R:ĕ▒▒d▒▒▒V▒▒▒▒▒*▒F&y_(ͬ▒▒*▒▒Ң=$_▒n▒▒Ox▒RI▒S ▒0▒▒Ƒi▒▒>▒b▒▒▒e▒▒'G▒bd▒▒▒▒*r*▒▒\▒C%4▒▒k▒~▒▒a▒▒▒▒d+▒hz▒Ȟ:Zh|▒0▒▒:=▒: ▒▒/▒+▒:▒▒▒▒{▒
+p|USy▒%C▒9▒R▒▒▒▒¸VB
+▒▒R▒<u"8▒▒׹▒▒▒T˖d▒X▒UVuZ`t]▒▒u
+t▒y▒▒F缝▒▒<+▒!▒▒E4▒,▒7▒▒t▒s▒▒ݎ▒▒▒O▒Y▒`p▒sv|▒6F▒q,▒EWA ▒1▒▒▒▒T}▒▒i▒Qe▒ݼ▒ё'V/Я▒#w▒▒W▒Uy▒▒▒▒D
+%:▒▒76v▒▒▒k8*▒▒a▒i▒▒}V▒▒▒W@|ǆx▒▒▒u▒Ƈ▒c▒▒▒i▒▒񕒰Y\e▒▒▒<G▒▒▒C
+                                                         ▒▒0▒f▒▒3p▒m
+▒▒      ▒։Ʒ▒q▒▒▒E▒QW\RW▒▒`▒/▒▒▒▒l▒&▒▒1cHBTC▒▒e▒O▒H*.▒PO▒▒.▒/▒&▒▒+&▒▒▒nmW▒M6▒}Ί4\S▒▒ǕM79▒▒▒c▒▒k!9>l
+▒JL0_1▒빼▒▒o▒▒▒cA▒▒▒%▒SQY=▒ӷV▒x▒%r▒d▒b▒▒[▒▒
+jR$▒7
+LM▒O▒t8Y▒&▒▒▒ȩ▒b|ڦJ
+▒n▒ں▒▒H▒mΘ▒▒h▒
+▒▒q▒▒)▒e▒:S▒6▒q▒W▒vKo▒t*Þ▒z▒ˢ9▒▒nH▒▒ ?▒V▒O▒▒▒O▒ؒ:▒4S▒vp▒▒f~▒▒T`▒
+S▒S>▒N▒
+▒|T▒▒
+▒&K֠▒▒▒VG▒▒8▒▒9▒R▒▒g▒▒▒▒ta▒N▒b/٥▒▒bI'▒▒?2AJ▒T▒▒Y▒#TGUC▒nؒ▒▒rC4c▒'pxd▒▒E▒B*▒▒▒s▒▒Q▒▒▒▒▒▒f▒
+▒ʰ'▒*▒J>}▒?Rۃ▒▒`▒▒▒x▒▒▒▒▒(妑Y▒▒▒▒aӄ▒▒fW▒3▒̇▒▒PJ▒▒▒#▒▒▒d4▒▒▒y]l▒CL▒▒Vv<▒Ф▒;OQ1▒▒▒A▒▒FVP▒▒)▒▒▒{▒
+▒▒/.▒h1OAH▒▒4BȈ,p▒▒5▒$▒&▒▒9̽▒T?▒v<▒▒m▒
+▒FF▒e▒ɪ=q▒▒]▒▒u▒
+                e       ▒T▒)▒
+▒▒E▒*F▒▒QE▒▒▒▒8▒'▒|▒,▒ʏ▒▒~▒~▒G▒?AWH▒t҇▒u▒tu'l?▒e▒▒▒▒▒ <-Ym▒▒▒u▒▒UQe▒
+▒▒oom▒A▒▒(ty▒*▒XE_▒1▒e]c~㾘▒▒ze)2C
+▒L▒▒pH▒ ▒▒,_
+            S*HV▒▒r8H▒▒▒▒1M#v▒▒
+7▒'▒
+9▒Tp▒{@V▒▒i߅▒5▒fWB▒\Q▒E▒▒[▒{▒m▒▒▒TY],▒^▒▒▒"▒
+▒▒!:xk▒▒▒9▒▒▒▒▒▒(▒|▒.▒▒▒▒W▒▒P{▒▒▒d      ▒▒:▒3▒KI▒{▒a▒*nZ▒#▒ZG▒▒▒R▒▒▒▒▒#▒▒▒▒▒MTb)▒I▒▒d▒E
+▒▒▒▒G▒▒Y%▒P!▒▒▒I▒▒Fܮ2wCe▒▒߲▒ӗl▒▒▒m▒9t▒7l3
+▒X▒▒$D▒j▒▒▒▒▒8wq▒▒▒▒Z▒▒▒▒T▒%\A▒e▒SA-▒d P▒TAe▒▒▒▒8▒N▒lnp▒=X▒l▒/=c▒▒5V▒▒▒6▒!▒J▒N=D▒Z▒▒    F4▒`▒▒
+t▒t▒F▒4▒42▒\r]▒▒ˮ>E▒▒▒▒▒G5z▒o▒#▒▒\YUE▒▒A▒▒▒I▒▒M▒▒<▒8▒   ▒A9▒▒▒z▒e▒K▒0F
+▒I<▒Ө߼b▒▒He~▒JT▒▒.ە▒▒H▒#▒▒XG▒A▒,▒MT▒v▒▒~D笊?fu`2▒F
+▒▒>7▒n▒▒X3▒▒rqM▒▒▒▒°
+▒▒▒Ě▒▒▒L▒
+▒▒K;Z▒\▒▒gM▒]▒▒▒F▒▒*CEN▒▒TGG}▒e▒�=}▒i▒▒▒▒▒B|▒맣▒▒U▒J<▒▒▒֍▒7▒▒~Z▒▒▒*▒/6T>r▒▒9-c▒▒]L▒▒$?▒7▒q▒▒▒▒^▒2nbA▒▒8>
+P▒▒▒▒▒r▒4▒jy▒▒▒\􍏸}▒▒_)▒J▒4-I#q▒▒▒▒d▒\d▒2U▒:;vȡɄ▒▒▒▒}0▒▒▒▒!4▒▒JA▒k&▒▒▒▒CK▒R▒0D.▒7@16s"Uf044(x▒蟬▒I(▒׉▒A▒3▒g<Lu▒.▒ظ▒C▒ ▒T#1       ▒f▒X9C)▒▒▒▒_▒▒▒2?▒Srq▒▒▒`觗
+▒▒N▒m▒▒▒GR▒咵▒f~f▒w▒8▒* 2▒T▒f<0S▒v▒F!▒2▒j▒▒Z▒D▒ ▒▒
+=3ʨd▒▒▒)▒]SaP                                     \▒rp"F▒▒▒▒▒▒C▒p▒ ▒A▒lqj*▒▒U>bv▒▒"~▒▒▒tędyFe#=$▒▒▒▒O▒Nwo▒_▒▒▒e3▒▒kʃ▒▒▒▒▒▒:▒0|▒d6MR▒G▒▒▒▒▒
+             \sݶ▒a▒▒▒▒X▒$▒▒R▒b?▒I▒▒4▒▒▒!▒Ic̞▒▒▒▒8▒▒▒*▒▒▒A8▒&Y▒Hzr▒▒!8▒V4▒ĻMpp▒K▒▒GQ▒▒R<r▒$▒Q▒$O▒▒,▒▒▒\▒*Y▒!▒h▒▒▒▒a▒▒?▒<▒0'▒▒%▒1A7▒+▒▒▒▒38▒▒DQ▒
+M▒W&[\▒▒S*▒=?t▒}▒▒2▒▒▒▒▒T;▒b▒▒▒▒8ei9▒▒|E▒rl▒MEH▒s▒~tu▒'▒▒\▒8▒▒▒▒Y▒R▒▒|M▒▒       ▒▒▒▒,▒4▒`▒S▒▒▒▒▒#▒▒z▒▒▒▒▒▒68▒▒▒k▒`▒▒ڙy▒8▒▒▒w▒T7s▒ع'S▒▒&܉▒1▒h▒^6(▒▒Xuq▒▒"▒ٓ▒▒y▒▒▒~▒▒▒▒▒n▒u>▒o▒▒0▒▒P▒Q[MZ-&fU▒▒=$T[▒▒m▒▒▒4▒▒▒▒Rx_▒u▒▒▒b▒+▒\▒4s#|▒▒▒▒▒▒ƻ▒J▒▒@▒,M▒▒▒ƚ▒
+    ▒SG'i▒▒▒qO▒QIKT▒▒ɣmN▒▒O▒▒Ʒ▒^▒W▒׿q▒)▒(H▒3S%E႕ڡ▒DmΘ▒▒+▒▒▒▒▒(U$ ▒\w▒t▒▒6▒o▒p:7#▒%▒$i▒7Y"b▒!▒VSb▒
+                                                                                                 ▒▒PװL▒#▒▒q▒▒œ▒!▒\IA9▒0Z&▒▒▒▒A=▒RY▒D▒▒ã)ц*I▒sr<▒5▒aҮ!폿▒▒=:▒G▒▒7[2▒▒}ye▒%▒v▒▒▒▒r▒       q▒@▒▒▒a▒▒R>▒▒▒▒▒▒ ▒▒<R▒▒;G"0eu▒T▒0▒▒"▒▒▒▒(▒▒n<Z:▒p▒t▒lZ>pw▒C▒R*▒J:-=D~▒O▒▒k▒▒t▒▒▒I▒S
+                               ▒X▒▒2▒"▒▒8▒]
+q▒fk▒▒ʹm%▒▒'▒▒▒e6p▒/-5Tb
+▒▒BGM▒▒▒g
+o
+▒O]Lx▒jն▒u:▒U▒s▒MO▒▒▒~"f▒▒▒vx4o-]d▒▒2▒▒ꍇ▒▒ ▒o2>▒▒▒m▒▒Y▒8▒RA2M▒▒▒$u6*q▒▒"<▒1▒i0▒`3▒r▒ʄ▒˧*▒▒ɿ▒ ▒U3E▒>rP▒▒▒3ϧ▒▒<p▒*H▒Ǥ▒▒Xۅ▒.I▒\▒MO'▒WSs▒▒▒G▒▒▒ȲDi▒▒!*i▒X▒▒S▒▒&▒i▒%▒=]▒▒▒Hm8▒▒n"=▒▒▒=<▒▒0du6*q}▒U▒c▒J7\▒5▒
+▒▒e▒▒3▒▒>k{▒▒a▒▒▒       V
+ʚ▒▒q▒o▒▒▒▒T▒▒3D-▒▒S▒▒
+I ▒▒▒=▒?▒▒▒s<▒ɘļ[ԩ▒▒m߳i▒3*E▒▒▒y▒t~M▒▒q▒|▒▒▒_y$▒▒'▒▒▒TU▒VK▒XsF▒O▒8▒sly/$▒|[▒▒S▒H`▒▒▒▒Ȁ7&▒R▒▒▒▒▒▒▒▒ת▒E▒jH▒1▒y餟yp▒▒t*▒
+j#!▒▒ԓ▒▒׻                                  ▒▒F▒ :▒▒▒▒▒:X▒▒D9▒▒bM▒▒pf6蟞b▒▒؎▒▒▒X▒)▒*c▒▒▒▒▒#Ď▒A▒9▒7e9X▒▒▒}▒▒
+D▒W▒▒*K▒▒▒|Seԝ▒:▒F$ݝ▒f=I8371d-▒;U▒▒▒▒a覣▒▒▒▒F▒h▒du▒▒▒▒▒,▒!▒▒▒y~▒▒g▒▒▒rZ▒˳
+▒)s▒=?▒2r▒▒3▒<W▒x▒k▒▒^M^▒▒pJ▒h▒▒Rg▒▒▒▒H▒▒▒X▒.>▒eg"8▒x▒▒▒\▒:▒▒▒▒▒8▒▒=▒Z▒6▒▒,G▒m▒▒f,▒p%]▒▒▒U▒Y▒▒Q7▒▒▒▒v8▒▒▒▒▒▒▒Ѷ▒▒▒▒0`p▒▒▒▒s▒▒n▒#▒E▒▒:▒J▒▒L▒▒m▒▒\}▒▒AN▒]u▒▒ ̖▒Z#▒h▒▒)▒J(▒(▒SC▒▒▒▒▒M▒▒▒▒▒Ueu▒▒P▒c▒3▒▒F▒▒1M▒
+                                                                                                                                                                        ▒▒N▒ظ▒x▒q
+▒▒q▒▒▒▒qURJ%▒Quo▒▒▒▒o▒▒▒▒E▒_E7▒▒f▒▒E1▒h▒yqe4u▒▒▒▒q+▒▒ G▒▒▒▒-▒]}▒U▒漴▒▒▒T>▒▒▒x▒)▒Ya▒]z▒E▒▒▒▒
+▒AvF▒H▒▒▒▒R▒=▒A/▒▒nˬG▒\G<1▒
+{▒▒▒▒▒▒Y:▒▒▒▒#▒t▒Q%=▒▒1▒F▒̦▒▒`▒lF▒62/;▒▒▒^$7▒s▒郔▒eٓ▒B▒▒ɬ▒▒@ ▒pF▒▒f▒▒Gn+X/oA▒2M▒¨.▒=▒▒F>/<r▒.)▒▒zN▒L~▒▒▒b▒A▒0w▒Q▒)▒P▒I;▒▒(a▒▒▒s▒▒▒▒4▒,▒7▒▒▒v▒6C▒9▒▒s
+_▒D▒M▒▒+ 0!1@P`a#Q23AC▒?!▒sYWV▒f('l▒&▒dfrӺ▒▒W▒u▒▒E▒~27c▒▒Ms9QV\▒▒▒▒SP9]                                                                           -▒}Q▒▒▒▒M0]▒▒3Y.▒)fo▒▒▒LE▒$k▒9x▒4g▒ԆS▒▒▒▒>P▒▒sD8▒▒9▒▒=0Tq▒]ނ▒▒_▒▒{▒.۞o▒▒▒▒▒'▒
+▒▒▒Ca▒d6▒▒▒ԬG▒▒G▒▒q▒u8▒
+                  ▒LZva▒▒';▒c▒ۨ v▒z▒wr▒▒ıK▒u▒#▒▒d▒▒6▒▒@▒▒rk▒▒▒▒ vFC}▒▒▒▒w,G2N>S▒▒rld▒▒▒▒Zl▒▒▒?▒▒~▒▒
+▒o▒▒▒#▒▒w▒▒fs▒▒▒▒;▒V▒
+                     ▒▒▒▒▒I
+[▒B≹▒QJ▒▒p▒▒l{▒Dm▒]k)▒s▒UU>▒▒w▒~[▒K▒ ▒9)▒t.▒T▒M▒▒hŨ▒mmsi▒▒▒S▒p▒▒2ƥ▒&▒jZ▒@▒MPچ|▒D!▒NU؃i▒a▒K+▒v▒▒x▒▒#i6U▒k▒▒j:▒@▒͙▒▒▒▒▒▒▒D▒▒E▒▒,=S▒▒]▒▒▒▒▒▒O▒▒qN:▒(s▒ֺ▒▒▒▒9▒▒!▒(▒_▒▒Ɩ'8▒▒> ▒▒dg▒K▒?▒▒,>▒▒▒▒z&<=▒▒▒▒ё(▒W▒:F▒▒%▒▒▒de▒ˮ@▒ׇ▒W▒GC▒&▒85▒▒▒▒uU▒vF▒ɹ▒x▒t▒J▒▒▒▒9▒,6▒▒▒oM dv=▒+▒o▒▒▒<▒▒@ ▒▒кk▒
+▒+▒▒"l{▒▒,C2▒
+_h{▒H▒▒,B▒▒▒.oo
+▒▒▒u▒▒▒▒~wOx`▒U▒▒gogRF%n▒*▒@u7▒▒▒▒Xn▒   F▒▒▒elcS▒u{▒:[▒▒䉲▒K▒}▒▒H▒▒5▒▒Lŧh▒▒▒Y▒▒▒Ycl▒▒▒_@▒w\▒▒qKen▒*▒S;▒[▒R▒▒ZZ▒]D▒g}"=▒q▒
+                                                                                                                         fik▒u
+▒▒▒h▒L▒▒▒▒7▒N▒▒*▒7Ӽ▒▒8▒)▒;t▒VQ▒▒▒_sӲvir▒▒u;▒{|.▒▒▒▒K▒]#▒▒A▒▒v▒3K▒▒▒};▒GDG▒}Ҫ▒▒                                                ▒▒▒▒▒C▒h3t▒V▒>▒▒▒▒▒<
+▒B▒▒};▒]▒▒YHچ▒▒▒|.!▒▒#▒▒▒▒,"▒T▒:hw▒/▒YDʆ▒ڞB▒▒㮣mKI▒к'ir#▒▒Wж▒▒Ա▒▒▒
+▒▒▒mCn;▒ctn▒▒<F▒▒▒▒▒▒▒tn ▒fP▒▒▒8x▒kgt▒.▒G▒▒<G▒▒▒-6>▒}▒▒x▒%i|i▒-6#▒▒▒İ▒▒▒F▒
+                                                                          M▒▒▒g▒        bXv▒▒"▒▒▒▒▒V'▒▒▒~0▒▒S▒▒▒▒VE▒L▒▒
+v▒▒▒▒#  ▒▒4▒▒f▒▒▒▒▒▒▒b▒Hh0▒ ▒KMg▒?Ӑ▒▒▒f▒M▒▒▒▒                                                                          q▒▒▒▒▒9c▒▒▒▒▒( !0@`P12AB"Qa▒?▒A▒6▒▒ҎA▒▒▒Vr▒▒▒
+9▒Q▒n▒H ▒]▒▒m▒▒Q▒+A▒▒▒u<0w▒▒F)▒▒h▒XDR▒ߪ▒▒ ▒▒▒.4
+                                               <Pw▒▒▒Q▒▒▒c
+▒3▒▒▒.40q▒@▒xͷ^▒▒▒▒▒▒▒A▒#▒s▒m6▒H▒,E▒▒<▒Lay▒▒▒D9`▒▒b▒▒@!Mi▒Um▒▒▒/*8▒a_0{▒܀▒▒gsC▒,E▒▒F▒▒#!▒▒▒x▒▒^▒(▒#-(▒YFo▒
+%▒▒kC▒▒▒s▒▒xR0▒▒2
+▒▒'4▒E▒▒▒▒0^▒h▒ha▒6▒|▒▒8Z"▒F8C▒P▒>H8x�ÚaaZFz@^▒kR▒▒
+!▒▒$▒ޡ▒▒,▒`▒▒▒C(p▒
+▒▒3jhY▒▒qi▒▒▒<+▒M▒0( =▒0▒▒▒▒▒aC(xC▒E▒SC▒▒.41▒Zl(▒B▒S#k?>▒\[▒QJ▒Mya▒▒▒<t▒8▒▒QJ▒Lw▒▒▒㥵Ŧ�P▒Jc▒M▒▒㥱▒�@▒▒<▒裔<t▒▒▒▒aG x▒q▒▒▒Q▒:\o,6▒▒<!ңyaQ▒<t▒▒,)▒▒.)K▒▒▒▒EE)jc▒▒▒.)K
+▒f▒▒e-:▒▒<X▒p▒▒i1▒å▒)i▒▒}▒.)▒M
+▒K▒jРP▒W▒
+        ▒▒%_K▒m(▒▒J▒k▒▒hډ▒▒▒▒▒ǥ▒▒Ǜ▒▒
+==> /home/yudhas/public_html/assets/images/blog-5.jpg <==
+a▒▒=PU▒ri▒Fn▒T▒/▒▒T▒l▒▒uTd▒x+▒▒▒V▒▒C~▒▒▒▒V8▒S▒▒▒▒▒▒n▒.$▒▒M▒EbpY▒A▒▒o▒▒▒XO▒▒▒▒▒N▒▒▒Ӏv▒MJ▒▒k▒m!▒M{dm▒D-:M▒▒x▒▒▒1▒dB▒V▒a▒▒!▒▒
+▒n9N▒o▒▒▒▒Rn▒9Eڀ▒▒▒c▒▒▒Qq▒#▒F3
+v▒M k▒n▒F▒Ӻ▒E(▒lVЃ▒2▒▒P▒▒B▒BǕ▒U▒▒xKd▒w▒P▒▒دK▒ٽ'▒S0kc▒kx9▒T6▒h▒*▒SFڈ▒nҷ▒V▒a▒▒▒▒+
+▒▒6▒▒e▒5)i▒}▒▒▒?▒{=*▒{m-▒#▒▒▒ڡ▒T▒&▒)Xږ  b▒n69▒▒▒AD▒:]m▒|v▒]▒▒▒a>▒▒▒pl▒▒▒N
+1L'g▒▒▒▒▒T▒.▒▒▒'R+)#▒x▒o6▒Eڀ▒▒e<@▒t}▒▒k
+Ag▒▒▒▒&▒gL▒2uS▒COɺ▒▒!▒6o+ҿ9"▒sNopcK▒▒▒c▒i▒>U▒▒
+▒+▒/鿅,▒?▒Әd▒`;▒▒▒(▒▒&▒*Fz'▒"▒▒~
+Ɔ▒▒▒b▒-▒1C0vǜ▒▒F▒l▒▒G x▒E▒
+#b[▒+Hڪg0▒▒▒E▒▒-▒T▒▒▒M9▒▒▒a▒SǸ▒e▒▒ٚ▒ʚ▒5▒▒w▒▒▒▒
+▒▒▒▒`▒9S▒Q▒▒▒Xe▒p▒/K;▒?
+                       o▒▒CU▒z▒▒▒z;▒▒▒▒ʴn3▒+▒▒▒▒WLc:▒▒E¶V첲▒▒V▒ϓe▒▒ka▒
+▒▒▒{)kx=▒▒*O▒E"!um(d3▒▒▒"▒0▒▒j▒߰▒[▒▒▒jËiǍף▒▒▒▒x▒▒SV^▒▒*▒▒▒u3▒          ▒?U▒s2V▒a▒Rë▒▒T▒▒▒r▒▒'u▒▒J.▒▒▒G▒▒z▒▒▒M▒
+;▒h▒
+(▒▒▒▒▒▒▒▒V▒ +▒c▒▒כ▒a▒▒▒> ▒(ݵ▒;▒4▒▒ u
+                                    ▒{▒gmu9▒▒▒▒Hc>; 6xC▒▒▒▒*Qg▒▒6Rq▒;▒~▒▒▒n▒▒▒ӭa▒▒9▒▒d▒▒qiD▒]b▒?▒▒{▒▒▒^▒▒▒▒ߢ2▒▒▒QH▒ݩ▒ěPޜ▒▒▒C▒▒ Bk▒D▒+▒▒_▒Z▒▒+otj▒▒▒▒7▒࣫▒▒▒▒
+▒f▒▒S▒$m▒<▒7▒▒e▒                                                                                                                                          ▒▒7ID
+▒▒▒[&l▒S>=▒▒▒▒H▒▒▒8\",m▒▒ii)▒▒
+▒Ъ0▒▒K▒▒sm▒-V▒▒'▒j▒▒`▒eE▒▒g'▒▒7+ђY▒G▒l▒E▒▒▒9▒SU(▒@▒NUM▒▒q▒@▒▒▒▒▒▒uS▒▒8▒*▒L
+▒▒z▒▒[n▒U4چ▒r▒Gau▒Ҷ▒▒▒▒▒#▒<▒▒9rE▒8=▒U▒▒▒dF▒J▒X▒O▒f▒0▒D▒>▒6-U▒{!&>TF▒▒▒▒N&▒c▒▒▒▒B▒ps▒+|r▒▒7R)▒▒▒▒▒▒=▒m▒▒▒gDtK▒|1T▒▒▒▒';▒U>"▒J▒#$݊▒OE▒▒
+                                                                                                                                    ▒▒r\▒f=1!▒e▒▒t▒{V͎ppsv#▒½E,.▒A▒QKdBF▒4▒▒▒4D;▒▒▒▒▒8hu▒z▒%ߪ▒#pH9▒▒1▒▒p{®       ▒▒5Z▒▒˴▒▒Z▒▒▒~▒▒ ƯLM▒▒▒▒U |▒;▒
+▒UUI1▒Jh▒D▒▒▒x!Q▒'▒▒▒!I▒!Ow▒J▒)▒v▒▒u0V▒▒g)"tgt
+▒▒▒▒k▒▒r▒V▒▒l▒▒▒ ▒&▒^▒X*▒r▒0-7tjX
+▒▒r▒h▒▒▒XV+-▒▒7j▒▒▒▒▒h▒▒:▒E▒'\pQ▒b▒▒
+▒P8▒▒▒▒S▒/[▒_▒▒0▒▒&▒▒^▒▒▒P▒x▒<YǺ▒&8▒▒iT▒▒6▒m▒tlp▒▒▒▒K▒▒2A▒
+\8▒¢▒▒▒▒▒▒▒.ܧ▒d▒ ▒Otz▒h▒Դ▒a%▒"▒▒,6+▒_E {▒K▒d▒▒<▒{SN▒iR▒▒▒7P▒,j▒VR8[p▒-?▒}▒/▒957▒▒▒L6U▒
+▒v▒▒7▒▒▒tow3
+▒▒▒▒▒▒KR▒▒9PP▒)▒^7)▒dC▒▒C
+                         S0.▒>▒ckE▒,
+                                    ▒▒+▒Z▒]^jj▒▒2n^▒▒$▒▒t▒▒q▒(▒$▒▒P▒5|▒l▒pئ8▒Ct▒▒g▒<s▒▒▒▒▒▒7▒▒8Y        ▒▒Z▒U▒S▒▒+▒▒`▒▒T▒ό▒▒9▒▒Aа,Y▒r▒▒P▒▒▒H▒l▒:▒(▒▒ON▒;▒+▒▒4▒V▒\▒ ت#▒!▒ƪ▒9̻B▒▒W:▒i▒▒▒_  ▒▒▒▒▒C▒X▒̨0*X▒_▒X
+nJߋM▒&lЎ▒▒▒-O▒q9]▒l▒▒▒w▒Zh▒t▒▒T▒:▒▒▒▒&▒▒7W▒j▒▒O▒\▒L▒o   M▒s6▒▒L{$iMWQ8▒G6▒ZX▒
+                                                                             ▒4▒▒S_QO▒  ▒1L4ȱOO▒q▒%[▒K▒▒▒!i▒6r▒**"▒;▒▒9▒▒▒▒     ▒▒▒▒+▒▒▒1▒Ƈr▒▒?▒0▒/▒▒8▒NB▒࣐^!u▒▒E/P=▒b`▒Z▒"P▒P)▒5▒▒+▒"▒▒▒i▒▒>S+▒!䛨7▒▒;▒KQ▒&▒( ▒rk▒▒>▒▒tm▒▒<▒▒▒Y:0▒O▒▒▒▒a▒QulO▒$▒▒vSP▒&▒X▒E=7
+,t▒▒ ▒X▒▒f▒▒#ݨ▒▒▒▒(▒2o*▒VXh▒,>▒:▒▒(▒▒▒▒C▒▒▒▒▒▒15▒fX▒K▒
+<!▒▒▒U▒RJ4▒▒▒▒-▒"▒[▒▒▒▒6▒▒3ɨk>▒rnD▒\HEzIǄ▒▒▒d▒[▒▒▒55[▒v<▒%o▒e▒)c▒▒▒j'▒i▒▒▒▒^ɮk▒▒"ة▒▒f▒!▒▒▒b-5k
+                                                                                              ▒r▒ç▒6▒l▒▒▒s▒qy0▒@q▒Du1▒3▒▒▒LN▒0▒▒▒<'▒▒▒m▒TDڈ▒U▒c▒▒s▒Ģ3▒1j@S▒k▒S▒8▒=▒▒qw▒hG▒▒Q▒$▒▒▒▒+▒2l▒ׅ▒G▒▒▒▒▒=H▒U▒▒si,v▒▒▒
+▒▒▒▒3▒)i▒▒VN▒q▒▒▒▒▒▒BF
+$▒Cqd▒x▒▒ju     n▒:▒IS▒\&V▒▒▒   ѵ▒▒]OAm▒*f2f▒▒▒k▒Ӣ&X7j▒"▒[m▒h▒▒|&▒m▒▒3▒▒▒▒      ▒Ǆ▒▒▒X▒▒B▒▒▒Ҝ
+.▒▒▒F{Z▒▒▒o▒▒▒▒J▒F7O▒▒_▒n~▒T▒▒▒Ŕ퍞▒▒▒▒^p▒L▒y/▒p▒▒▒kaC ▒Ζ▒▒▒▒▒▒Ux▒!▒▒▒j▒h▒٥ʶ▒▒▒'▒ܮ▒~▒▒x▒>.Eӷ▒T▒▒▒BmLg▒i^▒▒><{▒4▒▒▒P▒▒?▒%\f;▒▒▒▒4'E$▒*▒"▒▒▒@▒▒~5▒#▒W▒1▒O1▒p▒▒ì#f▒lR4JŌ▒S:g▒x▒▒m▒
+▒▒▒▒▒Jx▒▒U}u▒m▒▒.▒"▒u▒J+▒▒R▒▒▒S2▒c▒▒▒▒|▒▒o
+▒▒*▒\Ѻ ▒c▒▒v▒K▒2`"▒Vac▒p▒#c▒V9▒ ѱ▒▒V▒i▒▒;87BG▒▒M▒ ▒xVTԱJ=▒0▒▒&▒▒6R҃▒▒O▒t▒n▒k▒▒e▒▒▒M▒▒-▒ ▒w▒▒W▒D▒▒`8▒+▒▒-:6▒v▒▒▒R▒▒▒'▒O▒2g▒▒!,    ▒▒▒▒ss▒!▒IU▒▒▒
+▒
+T
+▒?▒f▒2▒A
+▒
+ x▒▒▒▒▒?▒▒s                                                                                                                                                                                                                                 ▒b2Bm▒O▒
+▒ݛ9ON▒g▒ڹ[▒i▒HW▒Ȳ▒▒*▒▒B▒3▒      x+R▒
+▒`o▒[+8▒uZ9LsMԐ▒&▒"▒p▒▒&▒O▒▒▒C▒▒{▒▒▒▒g▒$▒p▒U▒▒i$젨}4▒X▒X.1|A▒▒'▒▒▒)
+                                                                   zD9V▒▒w▒q|۵▒▒⬇uQ▒
+                                                                                    ▒▒▒۪▒▒▒▒qk▒x▒w▒'▒▒#▒▒m;▒+d▒▒O▒M▒▒▒S
+▒▒▒▒m▒ߥ▒e▒]}.K▒▒/ҴpWA▒▒▒▒▒▒u▒|▒d▒
+!▒▒1▒▒Bo▒1▒`▒M▒/k▒▒▒▒sKN▒bޟ.▒Zw▒▒׋l6*▒▒▒s       ▒▒j▒▒▒#▒c▒▒}▒▒▒▒▒▒j▒▒▒▒▒*W▒▒T_▒▒en▒▒?
+V▒▒▒▒▒
+▒▒o▒̛p▒▒▒v▒▒_▒XBAd▒
+▒W▒▒▒▒S9▒/▒o▒(▒5~▒▒▒▒▒▒▒▒݆▒:Fr.▒▒▒,v+▒▒▒▒t▒j▒*▒  ▒▒▒▒▒?k▒▒
+                                                         ▒5▒9zo
+                                                               ▒!▒▒~▒▒▒▒s▒▒▒=G-▒▒▒<▒▒w▒b▒▒▒▒`▒tWΚ▒ZwjaXv5E▒&▒▒!▒%o▒▒G▒ʙ▒▒z▒C▒^▒▒▒▒
+▒״g▒▒7▒▒f:Y0▒▒▒▒▒▒▒Fx#▒+▒W▒B▒▒b▒▒
+                                 ▒E▒▒▒B▒▒/▒0▒Q▒
+                                               ▒]?-r▒▒▒j▒▒$▒▒@▒▒K%e▒▒▒1▒▒3▒?▒z{ uT▒IE▒V
+m▒▒▒_▒▒▒Nc▒▒▒(▒▒▒f▒U▒▒/N▒▒▒!▒>▒▒10C▒▒▒`▒▒
+E▒MO▒~▒RVGT▒▒3▒u▒▒
+                  ▒>▒g▒▒▒
+                         ▒*▒▒▒;▒▒r▒▒▒▒▒▒▒?▒A▒׽▒;▒▒b▒▒0▒xC▒▒8▒i▒▒▒+*▒▒̆▒▒▒+5%w▒C▒o▒▒▒Q▒▒▒ʏ▒ش[=▒▒▒C▒▒$▒▒3▒▒▒T▒▒▒▒|\▒▒▒▒h)▒A▒>▒6▒Z▒n▒▒▒p▒!hŔ▒▒P▒!▒▒▒▒t▒'▒ ▒
+▒▒r▒▒▒▒▒P▒~P^▒m▒s▒▒▒▒J▒W▒▒Эn▒eD▒;Tea▒ə▒▒n▒n.+▒▒
+==> /home/yudhas/.npm/_logs/2026-12-01T13_49_59_767Z-debug-0.log <==
+108 silly ADD
+109 silly ADD
+110 silly ADD
+111 silly ADD
+112 silly ADD
+113 silly ADD
+114 silly ADD
+115 silly ADD
+116 silly ADD
+117 silly ADD
+118 silly ADD
+119 silly ADD
+120 silly ADD
+121 silly ADD
+122 silly ADD
+123 silly ADD
+124 silly ADD
+125 silly ADD
+126 silly ADD
+127 silly ADD
+128 silly ADD
+129 silly ADD
+130 silly ADD
+131 silly ADD
+132 verbose cwd /home/yudhas/apps/dailylog
+133 verbose os Linux 6.12.118+deb13-amd64
+134 verbose node v22.23.5
+135 verbose npm  v10.9.9
+136 verbose exit 0
+137 info ok
+
+==> /home/yudhas/.npm/_logs/2026-12-01T13_48_17_857Z-debug-0.log <==
+3736 silly ADD node_modules/@types/node
+3737 silly ADD node_modules/mysql2
+3738 silly ADD node_modules/jsonwebtoken
+3739 silly ADD node_modules/jquery
+3740 silly ADD node_modules/express
+3741 silly ADD node_modules/exceljs
+3742 silly ADD node_modules/dotenv
+3743 silly ADD node_modules/cors
+3744 silly ADD node_modules/concurrently
+3745 silly ADD node_modules/bcryptjs
+3746 silly ADD node_modules/axios
+3747 silly ADD node_modules/vite
+3748 silly ADD node_modules/@vitejs/plugin-react
+3749 silly ADD node_modules/react-dom
+3750 silly ADD node_modules/react
+3751 silly ADD node_modules/@phosphor-icons/react
+3752 silly ADD node_modules/@fontsource/space-grotesk
+3753 silly ADD node_modules/@fontsource/inter
+3754 silly ADD node_modules/@fontsource/ibm-plex-mono
+3755 verbose cwd /home/yudhas/apps/dailylog
+3756 verbose os Linux 6.12.118+deb13-amd64
+3757 verbose node v22.23.5
+3758 verbose npm  v10.9.9
+3759 notice
+3759 notice New major version of npm available! 10.9.9 -> 12.2.3
+3759 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+3759 notice To update run: npm install -g npm@12.2.3
+3759 notice  { force: true, [Symbol(proc-log.meta)]: true }
+3760 verbose exit 0
+3761 info ok
+
+root@DietPi:~# tail -f /home/yudhas/.pm2/logs/dailylog-error.log /var/log/nginx/error.log
+==> /home/yudhas/.pm2/logs/dailylog-error.log <==
+2026-12-01T14:13:18: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:21: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:24: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:27: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:31: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:34: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:37: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:40: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:43: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+2026-12-01T14:13:46: Gagal koneksi database: Access denied for user 'yudhas_iskariot'@'127.0.0.1'
+
+==> /var/log/nginx/error.log <==
+2026/12/01 12:37:39 [error] 29917#29917: *1441 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Flog.yudha.top&name=DailyLog.zip&upload=af15f2be2925dabc828ab6a28bc59477&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 12:37:44 [error] 29917#29917: *1338 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Flog.yudha.top&name=DailyLog.zip&upload=fed1befbce30075d63188365dc57c0b2&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 12:37:45 [error] 29918#29918: *1337 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Flog.yudha.top&name=DailyLog.zip&upload=1f9f3bb0c845bc98425b487a2f797110&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 12:37:46 [error] 29918#29918: *1438 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Flog.yudha.top&name=DailyLog.zip&upload=afec395c83bdcf2a2a8abd835227c7c5&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 13:31:18 [error] 29917#29917: *3403 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Fapps&name=DailyLog.zip&upload=af5313b045156ee040ad95a455d30eae&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 13:31:23 [error] 29917#29917: *3399 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Fapps&name=DailyLog.zip&upload=ea2ab719a8cbb5cf340fbb68f90ee3fd&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 13:31:24 [error] 29917#29917: *3385 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Fapps&name=DailyLog.zip&upload=b013258924ee7bd83c86290b34620679&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 13:31:25 [error] 29918#29918: *3382 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Fapps&name=DailyLog.zip&upload=886f984f40747920aeca9a1ec8245daf&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 13:31:25 [error] 29918#29918: *3381 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Fapps&name=DailyLog.zip&upload=7c15de1cb8674cb31f7ee24397470c67&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+2026/12/01 13:31:26 [error] 29918#29918: *3402 client intended to send too large body: 2097152 bytes, client: ::1, server: panel.yudha.top, request: "PUT /api/v1/accounts/1/files/upload?dir=%2Fapps&name=DailyLog.zip&upload=c2ece4cfc3c6ac94213eb7451baf3dc1&offset=0&total=75867413 HTTP/1.1", host: "panel.yudha.top"
+^C
+root@DietPi:~# ^C
+root@DietPi:~# ^C
+root@DietPi:~#

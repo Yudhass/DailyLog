@@ -3,44 +3,48 @@ import mysql from 'mysql2/promise';
 import readline from 'node:readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
 
-function getDatabaseUrl() {
-  if (process.env.DATABASE_URL) return process.env.DATABASE_URL;
-  const host = process.env.DB_HOST || 'localhost';
-  const port = process.env.DB_PORT || '3306';
-  const user = process.env.DB_USER || 'root';
-  const password = process.env.DB_PASSWORD || '';
-  const name = process.env.DB_NAME || 'db_dailylog';
-  const auth = password
-    ? `${encodeURIComponent(user)}:${encodeURIComponent(password)}`
-    : encodeURIComponent(user);
-  return `mysql://${auth}@${host}:${port}/${name}`;
-}
-
-function parseDbName(url) {
-  try {
-    const u = new URL(url);
-    return decodeURIComponent(u.pathname.replace(/^\//, '').split('/')[0] || '');
-  } catch {
-    const m = String(url).match(/\/([^/?]+)(\?|$)/);
-    return m?.[1] ?? '';
+function resolveDbConfig() {
+  if (process.env.DATABASE_URL) {
+    const u = new URL(process.env.DATABASE_URL);
+    return {
+      host: u.hostname,
+      port: Number(u.port) || 3306,
+      user: decodeURIComponent(u.username) || 'root',
+      password: decodeURIComponent(u.password) || '',
+      database: decodeURIComponent(u.pathname.replace(/^\//, '').split('/')[0] || ''),
+    };
   }
-}
-
-function baseConfigFromUrl(url) {
-  const u = new URL(url);
   return {
-    host: u.hostname || 'localhost',
-    port: Number(u.port) || 3306,
-    user: decodeURIComponent(u.username) || 'root',
-    password: decodeURIComponent(u.password) || '',
+    host: process.env.DB_HOST || 'localhost',
+    port: Number(process.env.DB_PORT) || 3306,
+    user: process.env.DB_USER || 'root',
+    password: process.env.DB_PASSWORD || '',
+    database: process.env.DB_NAME || 'db_dailylog',
   };
 }
 
-function buildSequelize(url) {
-  return new Sequelize(url, { logging: false });
+function getDatabaseUrl(config = resolveDbConfig()) {
+  const auth = config.password
+    ? `${encodeURIComponent(config.user)}:${encodeURIComponent(config.password)}`
+    : encodeURIComponent(config.user);
+  return `mysql://${auth}@${config.host}:${config.port}/${encodeURIComponent(config.database)}`;
 }
 
-export let sequelize = buildSequelize(getDatabaseUrl());
+function buildSequelize(config = resolveDbConfig()) {
+  return new Sequelize(config.database, config.user, config.password, {
+    host: config.host,
+    port: config.port,
+    dialect: 'mysql',
+    logging: false,
+    // Pastikan mysql2 memakai host persis seperti di env (localhost vs 127.0.0.1).
+    dialectOptions: {
+      host: config.host,
+      port: config.port,
+    },
+  });
+}
+
+export let sequelize = buildSequelize();
 
 export const VALID_STATUSES = ['TODO', 'IN_PROGRESS', 'DONE'];
 export const VALID_PRIORITIES = ['HIGH', 'MEDIUM', 'LOW'];
@@ -254,7 +258,7 @@ export function formatTags(arr) {
 
 // ---------- migrasi aman untuk MySQL tua (tanpa ALTER ... IF NOT EXISTS) ----------
 async function columnExists(table, column) {
-  const dbName = parseDbName(getDatabaseUrl());
+  const dbName = resolveDbConfig().database;
   const [rows] = await sequelize.query(
     'SELECT 1 FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? AND COLUMN_NAME = ? LIMIT 1',
     { replacements: [dbName, table, column] }
@@ -293,7 +297,7 @@ async function migrate() {
   try {
     const [cols] = await sequelize.query(
       'SELECT COLUMN_TYPE FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = ? AND TABLE_NAME = ? AND COLUMN_NAME = ? LIMIT 1',
-      { replacements: [parseDbName(getDatabaseUrl()), 'tasks', 'recurrence'] }
+      { replacements: [resolveDbConfig().database, 'tasks', 'recurrence'] }
     );
     const colType = String(cols?.[0]?.COLUMN_TYPE || cols?.[0]?.column_type || '');
     if (colType && !colType.includes('HOURLY')) {
@@ -325,44 +329,42 @@ async function tanya(pertanyaan) {
   }
 }
 
-async function createDatabase(dbName, url) {
-  const cfg = baseConfigFromUrl(url);
-  const conn = await mysql.createConnection({ ...cfg });
+async function createDatabase(config) {
+  const conn = await mysql.createConnection({
+    host: config.host,
+    port: config.port,
+    user: config.user,
+    password: config.password,
+  });
   try {
     await conn.execute(
-      `CREATE DATABASE IF NOT EXISTS \`${String(dbName).replace(/`/g, '')}\` CHARACTER SET utf8 COLLATE utf8_unicode_ci`
+      `CREATE DATABASE IF NOT EXISTS \`${String(config.database).replace(/`/g, '')}\` CHARACTER SET utf8 COLLATE utf8_unicode_ci`
     );
   } finally {
     await conn.end();
   }
 }
 
-function gantiNamaDbDiUrl(url, newName) {
-  const u = new URL(url);
-  u.pathname = `/${encodeURIComponent(newName)}`;
-  return u.toString();
-}
-
-async function handleMissingDatabase(dbName, url) {
-  console.error(`\nDatabase '${dbName}' tidak ditemukan (Unknown database).`);
+async function handleMissingDatabase(config) {
+  console.error(`\nDatabase '${config.database}' tidak ditemukan (Unknown database).`);
 
   // 1) Tanya dulu: mau dibuatkan otomatis atau tidak?
   let mauBuat = '';
   if (process.stdin.isTTY) {
-    mauBuat = (await tanya(`Mau dibuatkan database '${dbName}' secara otomatis? (Y/n): `)).toLowerCase();
+    mauBuat = (await tanya(`Mau dibuatkan database '${config.database}' secara otomatis? (Y/n): `)).toLowerCase();
   }
   const setuju = mauBuat === '' || mauBuat === 'y' || mauBuat === 'ya' || mauBuat === 'yes';
   if (!process.stdin.isTTY) {
-    console.log(`Mode non-interaktif: membuat database '${dbName}' otomatis...`);
+    console.log(`Mode non-interaktif: membuat database '${config.database}' otomatis...`);
   } else if (!setuju) {
     console.log('Batal membuat database otomatis.');
   }
 
   // 2) Tanya konfirmasi nama: sudah benar atau mau diubah?
-  let finalName = dbName;
+  let finalName = config.database;
   if (process.stdin.isTTY) {
     const jawabNama = await tanya(
-      `Nama database saat ini '${dbName}'. Sudah benar? (Enter = sudah benar / ketik nama baru): `
+      `Nama database saat ini '${config.database}'. Sudah benar? (Enter = sudah benar / ketik nama baru): `
     );
     if (jawabNama) {
       if (!/^[A-Za-z0-9_$]+$/.test(jawabNama)) {
@@ -372,36 +374,35 @@ async function handleMissingDatabase(dbName, url) {
     }
   }
 
-  if (!setuju && finalName === dbName) {
+  if (!setuju && finalName === config.database) {
     throw new Error(
-      `Database '${dbName}' belum ada. Buat manual: CREATE DATABASE ${dbName} CHARACTER SET utf8 COLLATE utf8_unicode_ci; lalu jalankan ulang.`
+      `Database '${config.database}' belum ada. Buat manual: CREATE DATABASE ${config.database} CHARACTER SET utf8 COLLATE utf8_unicode_ci; lalu jalankan ulang.`
     );
   }
 
-  const finalUrl = finalName === dbName ? url : gantiNamaDbDiUrl(url, finalName);
-  await createDatabase(finalName, finalUrl);
+  const finalConfig = { ...config, database: finalName };
+  await createDatabase(finalConfig);
   console.log(`Database '${finalName}' siap.`);
 
-  if (finalName !== dbName) {
+  if (finalName !== config.database) {
     try { await sequelize.close(); } catch { /* abaikan */ }
-    sequelize = buildSequelize(finalUrl);
+    sequelize = buildSequelize(finalConfig);
     models = defineModels(sequelize);
     rebindModels();
-    console.log(`Catatan: perbarui .env -> DB_HOST/DB_PORT/DB_USER/DB_PASSWORD/DB_NAME agar permanen.`);
+    console.log('Catatan: perbarui .env -> DB_HOST/DB_PORT/DB_USER/DB_PASSWORD/DB_NAME agar permanen.');
   }
-  return finalName !== dbName;
+  return finalName !== config.database;
 }
 
 export async function syncDb() {
-  const url = getDatabaseUrl();
-  const dbName = parseDbName(url);
+  const config = resolveDbConfig();
   try {
     await sequelize.sync();
     await migrate();
     return;
   } catch (err) {
     if (!isUnknownDatabaseError(err)) throw err;
-    await handleMissingDatabase(dbName, url);
+    await handleMissingDatabase(config);
     await sequelize.sync();
     await migrate();
   }
