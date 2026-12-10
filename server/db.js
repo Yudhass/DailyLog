@@ -2,24 +2,46 @@ import { Sequelize, DataTypes } from 'sequelize';
 import mysql from 'mysql2/promise';
 import readline from 'node:readline/promises';
 import { stdin as input, stdout as output } from 'node:process';
+import fs from 'node:fs';
+
+function resolveSocketPath(host) {
+  if (process.env.DB_SOCKET) return process.env.DB_SOCKET;
+  if (host !== 'localhost') return undefined;
+  // mysql2/sequelize pakai TCP; di MariaDB/MySQL, koneksi TCP ke localhost
+  // sering terlihat sebagai 127.0.0.1 sehingga grant 'user'@'localhost' tidak cocok.
+  // Jika socket Unix tersedia, pakai socket agar cocok dengan grant localhost.
+  const candidates = [
+    '/run/mysqld/mysqld.sock',
+    '/var/run/mysqld/mysqld.sock',
+    '/tmp/mysql.sock',
+    '/var/lib/mysql/mysql.sock',
+  ];
+  return candidates.find((p) => {
+    try { return fs.existsSync(p); } catch { return false; }
+  });
+}
 
 function resolveDbConfig() {
   if (process.env.DATABASE_URL) {
     const u = new URL(process.env.DATABASE_URL);
+    const host = u.hostname;
     return {
-      host: u.hostname,
+      host,
       port: Number(u.port) || 3306,
       user: decodeURIComponent(u.username) || 'root',
       password: decodeURIComponent(u.password) || '',
       database: decodeURIComponent(u.pathname.replace(/^\//, '').split('/')[0] || ''),
+      socketPath: resolveSocketPath(host),
     };
   }
+  const host = process.env.DB_HOST || 'localhost';
   return {
-    host: process.env.DB_HOST || 'localhost',
+    host,
     port: Number(process.env.DB_PORT) || 3306,
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASSWORD || '',
     database: process.env.DB_NAME || 'db_dailylog',
+    socketPath: resolveSocketPath(host),
   };
 }
 
@@ -31,16 +53,16 @@ function getDatabaseUrl(config = resolveDbConfig()) {
 }
 
 function buildSequelize(config = resolveDbConfig()) {
+  const dialectOptions = config.socketPath
+    ? { socketPath: config.socketPath }
+    : { host: config.host, port: config.port };
+
   return new Sequelize(config.database, config.user, config.password, {
-    host: config.host,
-    port: config.port,
+    host: config.socketPath ? undefined : config.host,
+    port: config.socketPath ? undefined : config.port,
     dialect: 'mysql',
     logging: false,
-    // Pastikan mysql2 memakai host persis seperti di env (localhost vs 127.0.0.1).
-    dialectOptions: {
-      host: config.host,
-      port: config.port,
-    },
+    dialectOptions,
   });
 }
 
@@ -331,8 +353,9 @@ async function tanya(pertanyaan) {
 
 async function createDatabase(config) {
   const conn = await mysql.createConnection({
-    host: config.host,
-    port: config.port,
+    host: config.socketPath ? undefined : config.host,
+    port: config.socketPath ? undefined : config.port,
+    socketPath: config.socketPath,
     user: config.user,
     password: config.password,
   });
