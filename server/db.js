@@ -249,6 +249,40 @@ function rebindModels() {
   StickyNote = models.StickyNote;
 }
 
+// ---------- helper tanggal lokal (anti geser zona waktu) ----------
+export function toLocalDateKey(value) {
+  if (!value) return '';
+  if (typeof value === 'string') {
+    const trimmed = value.trim();
+    const m = trimmed.match(/^(\d{4}-\d{2}-\d{2})$/);
+    if (m) return m[1];
+    const parsed = new Date(trimmed);
+    if (!Number.isNaN(parsed.getTime())) return toLocalDateKey(parsed);
+    return trimmed.slice(0, 10);
+  }
+  const d = value instanceof Date ? value : new Date(value);
+  if (Number.isNaN(d.getTime())) return '';
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+export function parseLocalDate(value) {
+  const key = toLocalDateKey(value);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(key)) return null;
+  const d = new Date(`${key}T00:00:00`);
+  return Number.isNaN(d.getTime()) ? null : d;
+}
+
+export function serializeTaskDate(task) {
+  const plain = task && typeof task.toJSON === 'function' ? task.toJSON() : { ...task };
+  if (plain.logDate !== undefined && plain.logDate !== null) {
+    plain.logDate = toLocalDateKey(plain.logDate);
+  }
+  return plain;
+}
+
 // ---------- helper durasi & tag ----------
 export function minutesBetween(startTime, endTime) {
   if (!startTime || !endTime) return 0;

@@ -2,7 +2,7 @@
 // API GET: network-first lalu cache (fallback baca offline).
 // Aset/statis: cache-first. Hanya tangani GET same-origin.
 
-const CACHE = 'dailylog-v2';
+const CACHE = 'dailylog-v3';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
@@ -24,18 +24,8 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== self.location.origin) return;
 
   if (url.pathname.startsWith('/api/')) {
-    // Hanya cache baca kalender/statistik; mutasi tidak pernah GET sehingga aman.
-    e.respondWith(
-      fetch(request)
-        .then((res) => {
-          if (res.ok) {
-            const copy = res.clone();
-            caches.open(CACHE).then((c) => c.put(request, copy)).catch(() => {});
-          }
-          return res;
-        })
-        .catch(() => caches.match(request).then((hit) => hit || Response.error()))
-    );
+    // JANGAN cache respons API agar data catatan/log tidak pernah bocor antar akun.
+    e.respondWith(fetch(request, { cache: 'no-store' }));
     return;
   }
   // HTML/navigasi: network-first agar deploy baru langsung kelihatan.

@@ -18,10 +18,10 @@ function PrivateLayout() {
   const { user } = useAuth();
   if (!user) return <Navigate to="/login" replace />;
   return (
-    <>
+    <div key={user.id}>
       <TopBar />
       <Outlet />
-    </>
+    </div>
   );
 }
 

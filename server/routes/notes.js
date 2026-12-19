@@ -148,7 +148,7 @@ router.patch('/reorder', async (req, res) => {
       const catId = item.categoryId && validCatIds.has(item.categoryId) ? item.categoryId : null;
       await StickyNote.update(
         { categoryId: catId, orderIndex: Number(item.orderIndex) || 0 },
-        { where: { id: item.id }, transaction: t }
+        { where: { id: item.id, userId: req.user.id }, transaction: t }
       );
     }
     await t.commit();

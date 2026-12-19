@@ -15,7 +15,7 @@ router.post('/register', async (req, res) => {
   if (password.length < 6)
     return res.status(400).json({ error: 'Password minimal 6 karakter' });
   try {
-    const user = await User.create({ name, email: email.toLowerCase(), password: await bcrypt.hash(password, 10) });
+    const user = await User.create({ name: String(name).trim(), email: String(email).trim().toLowerCase(), password: await bcrypt.hash(password, 10) });
     res.status(201).json(pub(user));
   } catch {
     res.status(409).json({ error: 'Email sudah terdaftar' });
@@ -24,7 +24,7 @@ router.post('/register', async (req, res) => {
 
 router.post('/login', async (req, res) => {
   const { email, password } = req.body || {};
-  const user = await User.findOne({ where: { email: (email || '').toLowerCase() } });
+  const user = await User.findOne({ where: { email: String(email || '').trim().toLowerCase() } });
   if (!user || !(await bcrypt.compare(password || '', user.password)))
     return res.status(401).json({ error: 'Email atau password salah' });
   const token = jwt.sign({ id: user.id, name: user.name, email: user.email }, process.env.JWT_SECRET, { expiresIn: '7d' });

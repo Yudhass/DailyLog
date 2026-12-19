@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { Task, VALID_PRIORITIES, VALID_STATUSES, formatTags } from '../db.js';
+import { Task, VALID_PRIORITIES, VALID_STATUSES, formatTags, parseLocalDate, serializeTaskDate } from '../db.js';
 import { authRequired } from '../middleware/auth.js';
 
 const router = Router();
@@ -21,7 +21,7 @@ router.post('/', async (req, res) => {
           userId: req.user.id,
           title: d.title,
           description: d.description || null,
-          logDate: new Date(`${d.logDate}T00:00:00`),
+          logDate: parseLocalDate(d.logDate) || new Date(`${d.logDate}T00:00:00`),
           startTime: d.startTime || null,
           endTime: d.endTime || null,
           status: VALID_STATUSES.includes(d.status) ? d.status : 'TODO',
@@ -33,19 +33,19 @@ router.post('/', async (req, res) => {
         });
         applied.push({ clientId: ch.clientId || null, id: row.id });
       } else if (ch.op === 'update') {
-        const row = await Task.findByPk(ch.id);
-        if (!row || row.userId !== req.user.id) throw new Error('tidak ditemukan');
+        const row = await Task.findOne({ where: { id: ch.id, userId: req.user.id } });
+        if (!row) throw new Error('tidak ditemukan');
         const remote = new Date(row.updatedAt).getTime();
         const local = ch.updatedAt ? new Date(ch.updatedAt).getTime() : 0;
         if (local && remote > local) {
-          conflicts.push({ id: row.id, server: row, reason: 'server lebih baru' });
+          conflicts.push({ id: row.id, server: serializeTaskDate(row), reason: 'server lebih baru' });
           continue;
         }
         const d = ch.data || {};
         await row.update({
           title: d.title ?? row.title,
           description: d.description ?? row.description,
-          logDate: d.logDate ? new Date(`${d.logDate}T00:00:00`) : row.logDate,
+          logDate: d.logDate ? (parseLocalDate(d.logDate) || row.logDate) : row.logDate,
           startTime: d.startTime === undefined ? row.startTime : d.startTime || null,
           endTime: d.endTime === undefined ? row.endTime : d.endTime || null,
           status: d.status ?? row.status,
@@ -56,8 +56,8 @@ router.post('/', async (req, res) => {
         });
         applied.push({ id: row.id });
       } else if (ch.op === 'delete') {
-        const row = await Task.findByPk(ch.id);
-        if (!row || row.userId !== req.user.id) throw new Error('tidak ditemukan');
+        const row = await Task.findOne({ where: { id: ch.id, userId: req.user.id } });
+        if (!row) throw new Error('tidak ditemukan');
         await row.destroy();
         applied.push({ id: ch.id, deleted: true });
       }
@@ -75,7 +75,7 @@ router.post('/', async (req, res) => {
       limit: 200,
     });
   }
-  res.json({ applied, conflicts, serverChanges, now: new Date().toISOString() });
+  res.json({ applied, conflicts, serverChanges: serverChanges.map(serializeTaskDate), now: new Date().toISOString() });
 });
 
 export default router;

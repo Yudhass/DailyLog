@@ -5,8 +5,26 @@ export function dateKey(d) {
   return `${y}-${m}-${day}`;
 }
 
+export function parseLocalDate(value) {
+  if (!value) return new Date(NaN);
+  if (value instanceof Date) return new Date(value.getFullYear(), value.getMonth(), value.getDate());
+  const str = String(value).trim();
+  const m = str.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (m) return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+  const parsed = new Date(str);
+  return Number.isNaN(parsed.getTime())
+    ? new Date(NaN)
+    : new Date(parsed.getFullYear(), parsed.getMonth(), parsed.getDate());
+}
+
 export function keyOfTask(task) {
-  return dateKey(new Date(task.logDate));
+  const raw = task?.logDate;
+  if (!raw) return '';
+  const str = String(raw).trim();
+  const m = str.match(/^(\d{4}-\d{2}-\d{2})$/);
+  if (m) return m[1];
+  const d = new Date(str);
+  return Number.isNaN(d.getTime()) ? str.slice(0, 10) : dateKey(d);
 }
 
 // 0=Min, 1=Sen, ..., 6=Sab (mengikuti Date.getDay()). Default 1 (Senin).
@@ -85,7 +103,7 @@ export function tambahBulan(d, n) {
 }
 
 export function jumlahHari(from, to) {
-  return Math.max(1, Math.round((new Date(to) - new Date(from)) / 86400000) + 1);
+  return Math.max(1, Math.round((parseLocalDate(to) - parseLocalDate(from)) / 86400000) + 1);
 }
 
 export function formatRentang(from, to) {

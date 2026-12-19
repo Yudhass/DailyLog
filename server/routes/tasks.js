@@ -2,6 +2,7 @@ import { Router } from 'express';
 import { Op } from 'sequelize';
 import {
   Task, VALID_STATUSES, VALID_PRIORITIES, VALID_RECURRENCE, VALID_SOURCES, formatTags, parseTags,
+  toLocalDateKey, parseLocalDate, serializeTaskDate,
 } from '../db.js';
 import { authRequired } from '../middleware/auth.js';
 
@@ -266,7 +267,7 @@ router.get('/', async (req, res) => {
       where: { ...where, logDate: { [Op.between]: [start, end] } },
       order: [['startTime', 'ASC'], ['createdAt', 'ASC']],
     });
-    return res.json(sortTasks(tasks));
+    return res.json(sortTasks(tasks).map(serializeTaskDate));
   }
   if (from && to) {
     const end = new Date(`${to}T23:59:59.999`);
@@ -275,7 +276,7 @@ router.get('/', async (req, res) => {
       where: { ...where, logDate: { [Op.between]: [startDate, end] } },
       order: [['logDate', 'ASC'], ['startTime', 'ASC']],
     });
-    return res.json(sortTasks(tasks));
+    return res.json(sortTasks(tasks).map(serializeTaskDate));
   }
   if (month && year) {
     const start = new Date(Number(year), Number(month) - 1, 1);
@@ -284,7 +285,7 @@ router.get('/', async (req, res) => {
       where: { ...where, logDate: { [Op.between]: [start, end] } },
       order: [['logDate', 'ASC']],
     });
-    return res.json(sortTasks(tasks));
+    return res.json(sortTasks(tasks).map(serializeTaskDate));
   }
   res.status(400).json({ error: 'Parameter month & year, date, atau from & to diperlukan' });
 });
@@ -306,11 +307,15 @@ router.post('/', async (req, res) => {
     return res.status(err.status || 400).json({ error: err.message });
   }
 
+  const logDateKey = toLocalDateKey(logDate);
+  const logDateObj = parseLocalDate(logDateKey);
+  if (!logDateObj) return res.status(400).json({ error: 'Format tanggal tidak valid' });
+
   const base = {
     userId: req.user.id,
     title,
     description: description || null,
-    logDate: new Date(`${logDate}T00:00:00`),
+    logDate: logDateObj,
     startTime: startTime || null,
     endTime: endTime || null,
     status: status || 'TODO',
@@ -330,7 +335,7 @@ router.post('/', async (req, res) => {
   // Ekspansi tugas berulang menjadi baris individual (maks 60)
   let created = [task];
   if (base.recurrence !== 'NONE') {
-    const dates = expandRecurrence(logDate, base.recurrence, recurrenceUntil, {
+    const dates = expandRecurrence(logDateKey, base.recurrence, recurrenceUntil, {
       interval: pattern.interval,
       days: pattern.days,
       monthDay: pattern.monthDay,
@@ -350,12 +355,12 @@ router.post('/', async (req, res) => {
       created = [task, ...rows];
     }
   }
-  res.status(201).json(created.length === 1 ? created[0] : created);
+  res.status(201).json(created.length === 1 ? serializeTaskDate(created[0]) : created.map(serializeTaskDate));
 });
 
 router.put('/:id', async (req, res) => {
-  const task = await Task.findByPk(req.params.id);
-  if (!task || task.userId !== req.user.id) return res.status(404).json({ error: 'Catatan tidak ditemukan' });
+  const task = await Task.findOne({ where: { id: req.params.id, userId: req.user.id } });
+  if (!task) return res.status(404).json({ error: 'Catatan tidak ditemukan' });
   const {
     title, description, logDate, startTime, endTime, status,
     priority, tags, recurrence, recurrenceUntil, estimatedMinutes, source,
@@ -385,7 +390,7 @@ router.put('/:id', async (req, res) => {
   await task.update({
     title: title ?? task.title,
     description: description ?? task.description,
-    logDate: logDate ? new Date(`${logDate}T00:00:00`) : task.logDate,
+    logDate: logDate ? (parseLocalDate(logDate) || task.logDate) : task.logDate,
     startTime: startTime === undefined ? task.startTime : startTime || null,
     endTime: endTime === undefined ? task.endTime : endTime || null,
     status: status ?? task.status,
@@ -404,12 +409,12 @@ router.put('/:id', async (req, res) => {
     estimatedMinutes: estimatedMinutes === undefined ? task.estimatedMinutes : estimatedMinutes ? Number(estimatedMinutes) : null,
     source: source ?? task.source,
   });
-  res.json(task);
+  res.json(serializeTaskDate(task));
 });
 
 router.delete('/:id', async (req, res) => {
-  const task = await Task.findByPk(req.params.id);
-  if (!task || task.userId !== req.user.id) return res.status(404).json({ error: 'Catatan tidak ditemukan' });
+  const task = await Task.findOne({ where: { id: req.params.id, userId: req.user.id } });
+  if (!task) return res.status(404).json({ error: 'Catatan tidak ditemukan' });
   await task.destroy();
   res.json({ ok: true });
 });

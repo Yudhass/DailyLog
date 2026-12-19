@@ -95,7 +95,7 @@ export default function Today() {
     try {
       const res = await (modal?.task
         ? api.put(`/tasks/${modal.task.id}`, payload)
-        : api.post('/tasks', { ...payload, logDate: date }));
+        : api.post('/tasks', { ...payload, logDate: payload.logDate || date }));
       setModal(null);
       // Tugas berulang mengembalikan array
       toast.success(modal?.task ? 'Catatan diperbarui.' : Array.isArray(res.data) ? 'Catatan berulang dibuat.' : 'Catatan ditambahkan.');

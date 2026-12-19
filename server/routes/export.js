@@ -2,7 +2,7 @@ import { Router } from 'express';
 import { Op } from 'sequelize';
 import PDFDocument from 'pdfkit';
 import ExcelJS from 'exceljs';
-import { Task, taskMinutes, parseTags } from '../db.js';
+import { Task, taskMinutes, parseTags, toLocalDateKey } from '../db.js';
 import { authRequired } from '../middleware/auth.js';
 
 const router = Router();
@@ -62,7 +62,7 @@ router.get('/pdf', async (req, res) => {
 
   let lastDay = '';
   for (const t of tasks) {
-    const day = new Date(t.logDate).toISOString().slice(0, 10);
+    const day = toLocalDateKey(t.logDate);
     if (day !== lastDay) {
       lastDay = day;
       doc.moveDown(0.5).fontSize(13).fillColor('#111').text(day, { underline: true });
@@ -97,7 +97,7 @@ router.get('/excel', async (req, res) => {
   ];
   for (const t of tasks) {
     ws.addRow({
-      tanggal: new Date(t.logDate).toISOString().slice(0, 10),
+      tanggal: toLocalDateKey(t.logDate),
       judul: t.title,
       status: t.status,
       prioritas: t.priority,

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Trash } from '@phosphor-icons/react';
-import { STATUS, dateKey } from '../utils/date.js';
+import { STATUS, keyOfTask } from '../utils/date.js';
 import { sanitizeHtml } from '../utils/sanitize.js';
 import { inputStyle } from './form.jsx';
 import TagInput from './TagInput.jsx';
@@ -78,11 +78,11 @@ function nowTime() {
 export default function TaskModal({ task, defaultDate, onClose, onSave, onDelete }) {
   const initialDow = task?.recurrenceDays
     ? String(task.recurrenceDays).split(',').map(Number).filter((n) => n >= 0 && n <= 6)
-    : [dowOf(task ? dateKey(new Date(task.logDate)) : defaultDate)];
+    : [dowOf(task ? keyOfTask(task) : defaultDate)];
   const [form, setForm] = useState({
     title: task?.title || '',
     description: task?.description || '',
-    logDate: task ? dateKey(new Date(task.logDate)) : defaultDate,
+    logDate: task ? keyOfTask(task) : defaultDate,
     startTime: task?.startTime || nowTime(),
     endTime: task?.endTime || '',
     status: task?.status || 'TODO',

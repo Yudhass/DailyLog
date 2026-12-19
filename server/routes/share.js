@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import crypto from 'node:crypto';
 import { Op } from 'sequelize';
-import { ShareLink, Task, User } from '../db.js';
+import { ShareLink, Task, User, serializeTaskDate } from '../db.js';
 import { authRequired } from '../middleware/auth.js';
 
 export const shareRouter = Router();
@@ -69,6 +69,6 @@ publicShareRouter.get('/:token', async (req, res) => {
     owner: owner ? owner.name : 'Pengguna DailyLog',
     dateFrom: link.dateFrom,
     dateTo: link.dateTo,
-    tasks,
+    tasks: tasks.map(serializeTaskDate),
   });
 });
